@@ -1,0 +1,8 @@
+<properties>
+    <property id="row1" type="string">hr</property>
+    <property id="row2" type="string">steps</property>
+    <property id="row3" type="string">batt</property>
+    <property id="row4" type="string">cal</property>
+    <property id="row5" type="string">dist</property>
+    <property id="row6" type="string">off</property>
+</properties>

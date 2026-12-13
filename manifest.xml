@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="A7C4D91E2B6F4A8C9D0E1F23456789AB" type="watchface" name="Garmin Terminal" entry="TerminalApp" minApiLevel="3.2.0">
+        <iq:products>
+            <iq:product id="fenix7pro" />
+        </iq:products>
+    </iq:application>
+</iq:manifest>
