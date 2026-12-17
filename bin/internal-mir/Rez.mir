@@ -1,0 +1,1500 @@
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,9,27,39]; @symbol_type<0> = [ResourceId,9,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 12; @symbol_moduledef = [Fonts,12,11,16]; ]
+    module Fonts {
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [TerminalMonoText,13,27,43]; @symbol_type<0> = [ResourceId,13,47,57]; ]
+        var TerminalMonoText as ResourceId;
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 16; @symbol_moduledef = [Strings,16,11,18]; ]
+    module Strings {
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 16; ]
+        <init> {
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 17; @position = 27; initialized = true; @symbol_vardef = [FontStyleTitle,17,27,41]; @symbol_type<0> = [ResourceId,17,45,55]; ]
+        var FontStyleTitle as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 18; @position = 27; initialized = true; @symbol_vardef = [FontGarmin,18,27,37]; @symbol_type<0> = [ResourceId,18,41,51]; ]
+        var FontGarmin as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 19; @position = 27; initialized = true; @symbol_vardef = [Steps,19,27,32]; @symbol_type<0> = [ResourceId,19,36,46]; ]
+        var Steps as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 20; @position = 27; initialized = true; @symbol_vardef = [ThemeTitle,20,27,37]; @symbol_type<0> = [ResourceId,20,41,51]; ]
+        var ThemeTitle as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 21; @position = 27; initialized = true; @symbol_vardef = [HeartRate,21,27,36]; @symbol_type<0> = [ResourceId,21,40,50]; ]
+        var HeartRate as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 22; @position = 27; initialized = true; @symbol_vardef = [Row5Title,22,27,36]; @symbol_type<0> = [ResourceId,22,40,50]; ]
+        var Row5Title as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 23; @position = 27; initialized = true; @symbol_vardef = [ThemeDark,23,27,36]; @symbol_type<0> = [ResourceId,23,40,50]; ]
+        var ThemeDark as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 24; @position = 27; initialized = true; @symbol_vardef = [BatteryPercent,24,27,41]; @symbol_type<0> = [ResourceId,24,45,55]; ]
+        var BatteryPercent as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 25; @position = 27; initialized = true; @symbol_vardef = [Off,25,27,30]; @symbol_type<0> = [ResourceId,25,34,44]; ]
+        var Off as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 26; @position = 27; initialized = true; @symbol_vardef = [AppName,26,27,34]; @symbol_type<0> = [ResourceId,26,38,48]; ]
+        var AppName as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 27; @position = 27; initialized = true; @symbol_vardef = [ThemeSolarizedLight,27,27,46]; @symbol_type<0> = [ResourceId,27,50,60]; ]
+        var ThemeSolarizedLight as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 28; @position = 27; initialized = true; @symbol_vardef = [BodyBattery,28,27,38]; @symbol_type<0> = [ResourceId,28,42,52]; ]
+        var BodyBattery as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 29; @position = 27; initialized = true; @symbol_vardef = [Row4Title,29,27,36]; @symbol_type<0> = [ResourceId,29,40,50]; ]
+        var Row4Title as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 30; @position = 27; initialized = true; @symbol_vardef = [Distance,30,27,35]; @symbol_type<0> = [ResourceId,30,39,49]; ]
+        var Distance as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 31; @position = 27; initialized = true; @symbol_vardef = [Floors,31,27,33]; @symbol_type<0> = [ResourceId,31,37,47]; ]
+        var Floors as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 32; @position = 27; initialized = true; @symbol_vardef = [Vo2Cycling,32,27,37]; @symbol_type<0> = [ResourceId,32,41,51]; ]
+        var Vo2Cycling as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 33; @position = 27; initialized = true; @symbol_vardef = [BatteryDays,33,27,38]; @symbol_type<0> = [ResourceId,33,42,52]; ]
+        var BatteryDays as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 34; @position = 27; initialized = true; @symbol_vardef = [Row1Title,34,27,36]; @symbol_type<0> = [ResourceId,34,40,50]; ]
+        var Row1Title as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 35; @position = 27; initialized = true; @symbol_vardef = [FontMonospace,35,27,40]; @symbol_type<0> = [ResourceId,35,44,54]; ]
+        var FontMonospace as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 36; @position = 27; initialized = true; @symbol_vardef = [HeaderNameTitle,36,27,42]; @symbol_type<0> = [ResourceId,36,46,56]; ]
+        var HeaderNameTitle as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 37; @position = 27; initialized = true; @symbol_vardef = [Stress,37,27,33]; @symbol_type<0> = [ResourceId,37,37,47]; ]
+        var Stress as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 38; @position = 27; initialized = true; @symbol_vardef = [Calories,38,27,35]; @symbol_type<0> = [ResourceId,38,39,49]; ]
+        var Calories as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 39; @position = 27; initialized = true; @symbol_vardef = [Weather,39,27,34]; @symbol_type<0> = [ResourceId,39,38,48]; ]
+        var Weather as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 40; @position = 27; initialized = true; @symbol_vardef = [Row3Title,40,27,36]; @symbol_type<0> = [ResourceId,40,40,50]; ]
+        var Row3Title as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 41; @position = 27; initialized = true; @symbol_vardef = [Row6Title,41,27,36]; @symbol_type<0> = [ResourceId,41,40,50]; ]
+        var Row6Title as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 42; @position = 27; initialized = true; @symbol_vardef = [Row2Title,42,27,36]; @symbol_type<0> = [ResourceId,42,40,50]; ]
+        var Row2Title as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 43; @position = 27; initialized = true; @symbol_vardef = [SunTimes,43,27,35]; @symbol_type<0> = [ResourceId,43,39,49]; ]
+        var SunTimes as ResourceId;
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 44; @position = 27; initialized = true; @symbol_vardef = [Vo2Running,44,27,37]; @symbol_type<0> = [ResourceId,44,41,51]; ]
+        var Vo2Running as ResourceId;
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 47; @symbol_moduledef = [Styles,47,11,17]; ]
+    module Styles {
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 47; ]
+        <init> {
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 48; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,48,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 48; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 49; @position = 18; @symbol_constdef = [exclude,49,18,25]; @symbol_type<0> = [Boolean,49,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 52; @symbol_moduledef = [system_size__menu_header,52,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 52; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 53; @position = 18; @symbol_constdef = [width,53,18,23]; @symbol_type<0> = [Number,53,27,33]; ]
+            const width as Number = 240;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 54; @position = 18; @symbol_constdef = [height,54,18,24]; @symbol_type<0> = [Number,54,28,34]; ]
+            const height as Number = 75;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 57; @symbol_moduledef = [system_loc__hint_button_left_bottom,57,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 57; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 58; @position = 18; @symbol_constdef = [x,58,18,19]; @symbol_type<0> = [Number,58,23,29]; ]
+            const x as Number = 9;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 59; @position = 18; @symbol_constdef = [y,59,18,19]; @symbol_type<0> = [Number,59,23,29]; ]
+            const y as Number = 159;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 62; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,62,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 62; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 63; @position = 18; @symbol_constdef = [exclude,63,18,25]; @symbol_type<0> = [Boolean,63,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 66; @symbol_moduledef = [prompt_loc__body_no_title,66,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 66; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 67; @position = 18; @symbol_constdef = [x,67,18,19]; @symbol_type<0> = [Number,67,23,29]; ]
+            const x as Number = 24;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 68; @position = 18; @symbol_constdef = [y,68,18,19]; @symbol_type<0> = [Number,68,23,29]; ]
+            const y as Number = 24;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 71; @symbol_moduledef = [system_icon_dark__about,71,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 71; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 72; @position = 18; @symbol_constdef = [filename,72,18,26]; @symbol_type<0> = [String,72,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__about.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 73; @position = 18; @symbol_constdef = [compress,73,18,26]; @symbol_type<0> = [String,73,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 74; @position = 18; @symbol_constdef = [dithering,74,18,27]; @symbol_type<0> = [String,74,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 75; @position = 18; @symbol_constdef = [automaticPalette,75,18,34]; @symbol_type<0> = [String,75,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 78; @symbol_moduledef = [system_icon_light__question,78,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 78; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 79; @position = 18; @symbol_constdef = [filename,79,18,26]; @symbol_type<0> = [String,79,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__question.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 80; @position = 18; @symbol_constdef = [dithering,80,18,27]; @symbol_type<0> = [String,80,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 83; @symbol_moduledef = [system_loc__hint_button_left_top,83,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 83; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 84; @position = 18; @symbol_constdef = [exclude,84,18,25]; @symbol_type<0> = [Boolean,84,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 87; @symbol_moduledef = [prompt_font__title,87,15,33]; ]
+        module prompt_font__title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 87; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 88 18 ]
+                symbol [ Graphics %tmp.1 88 34 42 ];
+                %tmp.1 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.2 88 43 62 ];
+                %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.3 88 63 71 ];
+                %tmp.3 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.4 88 72 92 ];
+                %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+                %tmp.5 = bitor %tmp.2 %tmp.4;
+                putv self :justification %tmp.5;
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 89 18 ]
+                symbol [ Graphics %tmp.6 89 25 33 ];
+                %tmp.6 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.7 89 34 44 ];
+                %tmp.7 = getv %tmp.6 :FONT_XTINY;
+                putv self :font %tmp.7;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 88; @position = 18; @symbol_constdef = [justification,88,18,31]; ]
+            const justification;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 89; @position = 18; @symbol_constdef = [font,89,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 92; @symbol_moduledef = [system_icon_dark__discard,92,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 92; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 93; @position = 18; @symbol_constdef = [filename,93,18,26]; @symbol_type<0> = [String,93,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__discard.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 94; @position = 18; @symbol_constdef = [compress,94,18,26]; @symbol_type<0> = [String,94,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 95; @position = 18; @symbol_constdef = [dithering,95,18,27]; @symbol_type<0> = [String,95,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 96; @position = 18; @symbol_constdef = [automaticPalette,96,18,34]; @symbol_type<0> = [String,96,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 99; @symbol_moduledef = [system_size__menu_item,99,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 99; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 100; @position = 18; @symbol_constdef = [width,100,18,23]; @symbol_type<0> = [Number,100,27,33]; ]
+            const width as Number = 240;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 101; @position = 18; @symbol_constdef = [height,101,18,24]; @symbol_type<0> = [Number,101,28,34]; ]
+            const height as Number = 63;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 104; @symbol_moduledef = [system_color_dark__text,104,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 104; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 106 18 ]
+                symbol [ Graphics %tmp.8 106 31 39 ];
+                %tmp.8 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.9 106 40 57 ];
+                %tmp.9 = getv %tmp.8 :COLOR_TRANSPARENT;
+                putv self :background %tmp.9;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 105; @position = 18; @symbol_constdef = [color,105,18,23]; @symbol_type<0> = [Number,105,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 106; @position = 18; @symbol_constdef = [background,106,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 109; @symbol_moduledef = [system_icon_destructive__discard,109,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 109; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 110; @position = 18; @symbol_constdef = [filename,110,18,26]; @symbol_type<0> = [String,110,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__discard.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 111; @position = 18; @symbol_constdef = [dithering,111,18,27]; @symbol_type<0> = [String,111,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 114; @symbol_moduledef = [system_icon_dark__hint_action_menu,114,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 114; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 115; @position = 18; @symbol_constdef = [filename,115,18,26]; @symbol_type<0> = [String,115,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 116; @position = 18; @symbol_constdef = [dithering,116,18,27]; @symbol_type<0> = [String,116,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 119; @symbol_moduledef = [prompt_size__title,119,15,33]; ]
+        module prompt_size__title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 119; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 120; @position = 18; @symbol_constdef = [width,120,18,23]; @symbol_type<0> = [Number,120,27,33]; ]
+            const width as Number = 192;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 121; @position = 18; @symbol_constdef = [height,121,18,24]; @symbol_type<0> = [Number,121,28,34]; ]
+            const height as Number = 36;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 124; @symbol_moduledef = [confirmation_font__body,124,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 124; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 125 18 ]
+                symbol [ Graphics %tmp.10 125 34 42 ];
+                %tmp.10 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.11 125 43 62 ];
+                %tmp.11 = getv %tmp.10 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.12 125 63 71 ];
+                %tmp.12 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.13 125 72 92 ];
+                %tmp.13 = getv %tmp.12 :TEXT_JUSTIFY_VCENTER;
+                %tmp.14 = bitor %tmp.11 %tmp.13;
+                putv self :justification %tmp.14;
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 126 18 ]
+                symbol [ Graphics %tmp.15 126 25 33 ];
+                %tmp.15 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.16 126 34 43 ];
+                %tmp.16 = getv %tmp.15 :FONT_TINY;
+                putv self :font %tmp.16;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 125; @position = 18; @symbol_constdef = [justification,125,18,31]; ]
+            const justification;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 126; @position = 18; @symbol_constdef = [font,126,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 129; @symbol_moduledef = [system_color_dark__background,129,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 129; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [color,130,18,23]; @symbol_type<0> = [Number,130,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 131; @position = 18; @symbol_constdef = [background,131,18,28]; @symbol_type<0> = [Number,131,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 134; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,134,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 134; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 135; @position = 18; @symbol_constdef = [filename,135,18,26]; @symbol_type<0> = [String,135,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__hint_button_left_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 136; @position = 18; @symbol_constdef = [dithering,136,18,27]; @symbol_type<0> = [String,136,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 139; @symbol_moduledef = [system_size__launch_icon,139,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 139; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 140; @position = 18; @symbol_constdef = [scaleX,140,18,24]; @symbol_type<0> = [Number,140,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 141; @position = 18; @symbol_constdef = [scaleY,141,18,24]; @symbol_type<0> = [Number,141,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 142; @position = 18; @symbol_constdef = [scaleRelativeTo,142,18,33]; @symbol_type<0> = [String,142,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 145; @symbol_moduledef = [confirmation_input__confirm,145,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 145; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 146 18 ]
+                symbol [ WatchUi %tmp.17 146 27 34 ];
+                %tmp.17 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.18 146 35 44 ];
+                %tmp.18 = getv %tmp.17 :KEY_ENTER;
+                putv self :button %tmp.18;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 146; @position = 18; @symbol_constdef = [button,146,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 149; @symbol_moduledef = [prompt_font__body_with_title,149,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 149; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 150 18 ]
+                symbol [ Graphics %tmp.19 150 34 42 ];
+                %tmp.19 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.20 150 43 62 ];
+                %tmp.20 = getv %tmp.19 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.20;
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 151 18 ]
+                symbol [ Graphics %tmp.21 151 25 33 ];
+                %tmp.21 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.22 151 34 43 ];
+                %tmp.22 = getv %tmp.21 :FONT_TINY;
+                putv self :font %tmp.22;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 150; @position = 18; @symbol_constdef = [justification,150,18,31]; ]
+            const justification;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 151; @position = 18; @symbol_constdef = [font,151,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 154; @symbol_moduledef = [confirmation_loc__body,154,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 154; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 155; @position = 18; @symbol_constdef = [x,155,18,19]; @symbol_type<0> = [Number,155,23,29]; ]
+            const x as Number = 48;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 156; @position = 18; @symbol_constdef = [y,156,18,19]; @symbol_type<0> = [Number,156,23,29]; ]
+            const y as Number = 48;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 159; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,159,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 159; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 160; @position = 18; @symbol_constdef = [filename,160,18,26]; @symbol_type<0> = [String,160,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__hint_button_left_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 161; @position = 18; @symbol_constdef = [dithering,161,18,27]; @symbol_type<0> = [String,161,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 164; @symbol_moduledef = [prompt_color_dark__background,164,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 164; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 165; @position = 18; @symbol_constdef = [color,165,18,23]; @symbol_type<0> = [Number,165,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 166; @position = 18; @symbol_constdef = [background,166,18,28]; @symbol_type<0> = [Number,166,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 169; @symbol_moduledef = [system_icon_destructive__hint_action_menu,169,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 169; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 170; @position = 18; @symbol_constdef = [filename,170,18,26]; @symbol_type<0> = [String,170,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 171; @position = 18; @symbol_constdef = [dithering,171,18,27]; @symbol_type<0> = [String,171,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 174; @symbol_moduledef = [system_loc__hint_action_menu,174,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 174; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 175; @position = 18; @symbol_constdef = [x,175,18,19]; @symbol_type<0> = [Number,175,23,29]; ]
+            const x as Number = 207;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 176; @position = 18; @symbol_constdef = [y,176,18,19]; @symbol_type<0> = [Number,176,23,29]; ]
+            const y as Number = 44;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 179; @symbol_moduledef = [confirmation_icon__hint_confirm,179,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 179; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 180; @position = 18; @symbol_constdef = [filename,180,18,26]; @symbol_type<0> = [String,180,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 181; @position = 18; @symbol_constdef = [dithering,181,18,27]; @symbol_type<0> = [String,181,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 184; @symbol_moduledef = [system_loc__hint_button_left_middle,184,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 184; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 185; @position = 18; @symbol_constdef = [x,185,18,19]; @symbol_type<0> = [Number,185,23,29]; ]
+            const x as Number = 2;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 186; @position = 18; @symbol_constdef = [y,186,18,19]; @symbol_type<0> = [Number,186,23,29]; ]
+            const y as Number = 100;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 189; @symbol_moduledef = [prompt_size__body_no_title,189,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 189; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 190; @position = 18; @symbol_constdef = [width,190,18,23]; @symbol_type<0> = [Number,190,27,33]; ]
+            const width as Number = 192;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 191; @position = 18; @symbol_constdef = [height,191,18,24]; @symbol_type<0> = [Number,191,28,34]; ]
+            const height as Number = 192;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 194; @symbol_moduledef = [system_icon_light__hint_button_left_top,194,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 194; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 195; @position = 18; @symbol_constdef = [filename,195,18,26]; @symbol_type<0> = [String,195,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__hint_button_left_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 196; @position = 18; @symbol_constdef = [dithering,196,18,27]; @symbol_type<0> = [String,196,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 199; @symbol_moduledef = [prompt_color_light__background,199,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 199; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 200; @position = 18; @symbol_constdef = [color,200,18,23]; @symbol_type<0> = [Number,200,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 201; @position = 18; @symbol_constdef = [background,201,18,28]; @symbol_type<0> = [Number,201,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 204; @symbol_moduledef = [confirmation_input__delete,204,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 204; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 205 18 ]
+                symbol [ WatchUi %tmp.23 205 27 34 ];
+                %tmp.23 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.24 205 35 44 ];
+                %tmp.24 = getv %tmp.23 :KEY_ENTER;
+                putv self :button %tmp.24;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 205; @position = 18; @symbol_constdef = [button,205,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 208; @symbol_moduledef = [system_icon_dark__hint_button_left_top,208,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 208; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 209; @position = 18; @symbol_constdef = [filename,209,18,26]; @symbol_type<0> = [String,209,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__hint_button_left_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 210; @position = 18; @symbol_constdef = [dithering,210,18,27]; @symbol_type<0> = [String,210,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 213; @symbol_moduledef = [system_input__action_menu,213,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 213; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 214 18 ]
+                symbol [ WatchUi %tmp.25 214 27 34 ];
+                %tmp.25 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.26 214 35 44 ];
+                %tmp.26 = getv %tmp.25 :KEY_ENTER;
+                putv self :button %tmp.26;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 214; @position = 18; @symbol_constdef = [button,214,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 217; @symbol_moduledef = [system_icon_light__save,217,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 217; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 218; @position = 18; @symbol_constdef = [filename,218,18,26]; @symbol_type<0> = [String,218,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__save.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 219; @position = 18; @symbol_constdef = [dithering,219,18,27]; @symbol_type<0> = [String,219,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 222; @symbol_moduledef = [prompt_color_light__body,222,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 222; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 224 18 ]
+                symbol [ Graphics %tmp.27 224 31 39 ];
+                %tmp.27 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.28 224 40 57 ];
+                %tmp.28 = getv %tmp.27 :COLOR_TRANSPARENT;
+                putv self :background %tmp.28;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 223; @position = 18; @symbol_constdef = [color,223,18,23]; @symbol_type<0> = [Number,223,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 224; @position = 18; @symbol_constdef = [background,224,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 227; @symbol_moduledef = [system_loc__subwindow,227,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 227; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 228; @position = 18; @symbol_constdef = [exclude,228,18,25]; @symbol_type<0> = [Boolean,228,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 231; @symbol_moduledef = [system_icon_light__warning,231,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 231; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 232; @position = 18; @symbol_constdef = [filename,232,18,26]; @symbol_type<0> = [String,232,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__warning.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 233; @position = 18; @symbol_constdef = [dithering,233,18,27]; @symbol_type<0> = [String,233,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 236; @symbol_moduledef = [confirmation_color_light__body,236,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 236; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 238 18 ]
+                symbol [ Graphics %tmp.29 238 31 39 ];
+                %tmp.29 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.30 238 40 57 ];
+                %tmp.30 = getv %tmp.29 :COLOR_TRANSPARENT;
+                putv self :background %tmp.30;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 237; @position = 18; @symbol_constdef = [color,237,18,23]; @symbol_type<0> = [Number,237,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [background,238,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 241; @symbol_moduledef = [confirmation_icon_light__hint_keep,241,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 241; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 242; @position = 18; @symbol_constdef = [filename,242,18,26]; @symbol_type<0> = [String,242,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 243; @position = 18; @symbol_constdef = [dithering,243,18,27]; @symbol_type<0> = [String,243,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 246; @symbol_moduledef = [activity_color_light__background,246,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 246; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 247; @position = 18; @symbol_constdef = [color,247,18,23]; @symbol_type<0> = [Number,247,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 248; @position = 18; @symbol_constdef = [background,248,18,28]; @symbol_type<0> = [Number,248,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 251; @symbol_moduledef = [system_icon_positive__hint_button_right_top,251,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 251; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 252; @position = 18; @symbol_constdef = [filename,252,18,26]; @symbol_type<0> = [String,252,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 253; @position = 18; @symbol_constdef = [dithering,253,18,27]; @symbol_type<0> = [String,253,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 256; @symbol_moduledef = [system_size__screen,256,15,34]; ]
+        module system_size__screen {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 256; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 257; @position = 18; @symbol_constdef = [width,257,18,23]; @symbol_type<0> = [Number,257,27,33]; ]
+            const width as Number = 240;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 258; @position = 18; @symbol_constdef = [height,258,18,24]; @symbol_type<0> = [Number,258,28,34]; ]
+            const height as Number = 240;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 261; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,261,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 261; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 262; @position = 18; @symbol_constdef = [filename,262,18,26]; @symbol_type<0> = [String,262,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__hint_button_right_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 263; @position = 18; @symbol_constdef = [dithering,263,18,27]; @symbol_type<0> = [String,263,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 266; @symbol_moduledef = [system_color_light__background,266,15,45]; ]
+        module system_color_light__background {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 266; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 267; @position = 18; @symbol_constdef = [color,267,18,23]; @symbol_type<0> = [Number,267,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 268; @position = 18; @symbol_constdef = [background,268,18,28]; @symbol_type<0> = [Number,268,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 271; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,271,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 271; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 272; @position = 18; @symbol_constdef = [filename,272,18,26]; @symbol_type<0> = [String,272,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 273; @position = 18; @symbol_constdef = [dithering,273,18,27]; @symbol_type<0> = [String,273,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 276; @symbol_moduledef = [confirmation_loc__hint_confirm,276,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 276; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 277; @position = 18; @symbol_constdef = [x,277,18,19]; @symbol_type<0> = [Number,277,23,29]; ]
+            const x as Number = 193;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 278; @position = 18; @symbol_constdef = [y,278,18,19]; @symbol_type<0> = [Number,278,23,29]; ]
+            const y as Number = 44;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 281; @symbol_moduledef = [activity_color_dark__text,281,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 281; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 283 18 ]
+                symbol [ Graphics %tmp.31 283 31 39 ];
+                %tmp.31 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.32 283 40 57 ];
+                %tmp.32 = getv %tmp.31 :COLOR_TRANSPARENT;
+                putv self :background %tmp.32;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 282; @position = 18; @symbol_constdef = [color,282,18,23]; @symbol_type<0> = [Number,282,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [background,283,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 286; @symbol_moduledef = [confirmation_input__keep,286,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 286; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 287 18 ]
+                symbol [ WatchUi %tmp.33 287 27 34 ];
+                %tmp.33 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.34 287 35 43 ];
+                %tmp.34 = getv %tmp.33 :KEY_DOWN;
+                putv self :button %tmp.34;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 287; @position = 18; @symbol_constdef = [button,287,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 290; @symbol_moduledef = [prompt_loc__body_with_title,290,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 290; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 291; @position = 18; @symbol_constdef = [x,291,18,19]; @symbol_type<0> = [Number,291,23,29]; ]
+            const x as Number = 24;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 292; @position = 18; @symbol_constdef = [y,292,18,19]; @symbol_type<0> = [Number,292,23,29]; ]
+            const y as Number = 72;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 295; @symbol_moduledef = [system_icon_dark__search,295,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 295; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 296; @position = 18; @symbol_constdef = [filename,296,18,26]; @symbol_type<0> = [String,296,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__search.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 297; @position = 18; @symbol_constdef = [compress,297,18,26]; @symbol_type<0> = [String,297,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 298; @position = 18; @symbol_constdef = [dithering,298,18,27]; @symbol_type<0> = [String,298,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 299; @position = 18; @symbol_constdef = [automaticPalette,299,18,34]; @symbol_type<0> = [String,299,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 302; @symbol_moduledef = [activity_color_light__text,302,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 302; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 304 18 ]
+                symbol [ Graphics %tmp.35 304 31 39 ];
+                %tmp.35 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.36 304 40 57 ];
+                %tmp.36 = getv %tmp.35 :COLOR_TRANSPARENT;
+                putv self :background %tmp.36;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 303; @position = 18; @symbol_constdef = [color,303,18,23]; @symbol_type<0> = [Number,303,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 304; @position = 18; @symbol_constdef = [background,304,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 307; @symbol_moduledef = [confirmation_icon__hint_keep,307,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 307; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 308; @position = 18; @symbol_constdef = [filename,308,18,26]; @symbol_type<0> = [String,308,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 309; @position = 18; @symbol_constdef = [dithering,309,18,27]; @symbol_type<0> = [String,309,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 312; @symbol_moduledef = [system_icon_dark__save,312,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 312; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 313; @position = 18; @symbol_constdef = [filename,313,18,26]; @symbol_type<0> = [String,313,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__save.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 314; @position = 18; @symbol_constdef = [compress,314,18,26]; @symbol_type<0> = [String,314,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 315; @position = 18; @symbol_constdef = [dithering,315,18,27]; @symbol_type<0> = [String,315,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 316; @position = 18; @symbol_constdef = [automaticPalette,316,18,34]; @symbol_type<0> = [String,316,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 319; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,319,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 319; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 320; @position = 18; @symbol_constdef = [filename,320,18,26]; @symbol_type<0> = [String,320,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__hint_button_left_middle.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 321; @position = 18; @symbol_constdef = [dithering,321,18,27]; @symbol_type<0> = [String,321,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 324; @symbol_moduledef = [system_icon_light__search,324,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 324; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 325; @position = 18; @symbol_constdef = [filename,325,18,26]; @symbol_type<0> = [String,325,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__search.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 326; @position = 18; @symbol_constdef = [dithering,326,18,27]; @symbol_type<0> = [String,326,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 329; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,329,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 329; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 330; @position = 18; @symbol_constdef = [filename,330,18,26]; @symbol_type<0> = [String,330,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__hint_button_left_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 331; @position = 18; @symbol_constdef = [dithering,331,18,27]; @symbol_type<0> = [String,331,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 334; @symbol_moduledef = [system_icon_positive__hint_button_left_top,334,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 334; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [filename,335,18,26]; @symbol_type<0> = [String,335,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__hint_button_left_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 336; @position = 18; @symbol_constdef = [dithering,336,18,27]; @symbol_type<0> = [String,336,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 339; @symbol_moduledef = [system_loc__hint_button_right_bottom,339,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 339; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [x,340,18,19]; @symbol_type<0> = [Number,340,23,29]; ]
+            const x as Number = 206;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 341; @position = 18; @symbol_constdef = [y,341,18,19]; @symbol_type<0> = [Number,341,23,29]; ]
+            const y as Number = 159;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 344; @symbol_moduledef = [confirmation_icon_dark__hint_reject,344,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 344; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 345; @position = 18; @symbol_constdef = [filename,345,18,26]; @symbol_type<0> = [String,345,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 346; @position = 18; @symbol_constdef = [dithering,346,18,27]; @symbol_type<0> = [String,346,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 349; @symbol_moduledef = [confirmation_color_dark__body,349,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 349; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 351 18 ]
+                symbol [ Graphics %tmp.37 351 31 39 ];
+                %tmp.37 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.38 351 40 57 ];
+                %tmp.38 = getv %tmp.37 :COLOR_TRANSPARENT;
+                putv self :background %tmp.38;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 350; @position = 18; @symbol_constdef = [color,350,18,23]; @symbol_type<0> = [Number,350,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 351; @position = 18; @symbol_constdef = [background,351,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 354; @symbol_moduledef = [confirmation_icon_light__hint_confirm,354,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 354; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 355; @position = 18; @symbol_constdef = [filename,355,18,26]; @symbol_type<0> = [String,355,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 356; @position = 18; @symbol_constdef = [dithering,356,18,27]; @symbol_type<0> = [String,356,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 359; @symbol_moduledef = [prompt_color_dark__title,359,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 359; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 361 18 ]
+                symbol [ Graphics %tmp.39 361 31 39 ];
+                %tmp.39 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.40 361 40 57 ];
+                %tmp.40 = getv %tmp.39 :COLOR_TRANSPARENT;
+                putv self :background %tmp.40;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 360; @position = 18; @symbol_constdef = [color,360,18,23]; @symbol_type<0> = [Number,360,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 361; @position = 18; @symbol_constdef = [background,361,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 364; @symbol_moduledef = [system_icon_destructive__cancel,364,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 364; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 365; @position = 18; @symbol_constdef = [filename,365,18,26]; @symbol_type<0> = [String,365,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__cancel.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 366; @position = 18; @symbol_constdef = [dithering,366,18,27]; @symbol_type<0> = [String,366,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 369; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,369,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 369; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 370; @position = 18; @symbol_constdef = [filename,370,18,26]; @symbol_type<0> = [String,370,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 371; @position = 18; @symbol_constdef = [dithering,371,18,27]; @symbol_type<0> = [String,371,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 374; @symbol_moduledef = [prompt_loc__title,374,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 374; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 375; @position = 18; @symbol_constdef = [x,375,18,19]; @symbol_type<0> = [Number,375,23,29]; ]
+            const x as Number = 24;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 376; @position = 18; @symbol_constdef = [y,376,18,19]; @symbol_type<0> = [Number,376,23,29]; ]
+            const y as Number = 18;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 379; @symbol_moduledef = [confirmation_font_enhanced_readability__body,379,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 379; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 380; @position = 18; @symbol_constdef = [exclude,380,18,25]; @symbol_type<0> = [Boolean,380,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 383; @symbol_moduledef = [prompt_color_light__title,383,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 383; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 385 18 ]
+                symbol [ Graphics %tmp.41 385 31 39 ];
+                %tmp.41 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.42 385 40 57 ];
+                %tmp.42 = getv %tmp.41 :COLOR_TRANSPARENT;
+                putv self :background %tmp.42;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 384; @position = 18; @symbol_constdef = [color,384,18,23]; @symbol_type<0> = [Number,384,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 385; @position = 18; @symbol_constdef = [background,385,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 388; @symbol_moduledef = [system_icon_dark__hint_button_right_top,388,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 388; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 389; @position = 18; @symbol_constdef = [filename,389,18,26]; @symbol_type<0> = [String,389,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 390; @position = 18; @symbol_constdef = [dithering,390,18,27]; @symbol_type<0> = [String,390,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 393; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,393,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 393; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 394; @position = 18; @symbol_constdef = [filename,394,18,26]; @symbol_type<0> = [String,394,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__hint_button_left_middle.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 395; @position = 18; @symbol_constdef = [dithering,395,18,27]; @symbol_type<0> = [String,395,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 398; @symbol_moduledef = [confirmation_icon_dark__hint_keep,398,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 398; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 399; @position = 18; @symbol_constdef = [filename,399,18,26]; @symbol_type<0> = [String,399,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 400; @position = 18; @symbol_constdef = [dithering,400,18,27]; @symbol_type<0> = [String,400,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 403; @symbol_moduledef = [system_icon_light__cancel,403,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 403; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 404; @position = 18; @symbol_constdef = [filename,404,18,26]; @symbol_type<0> = [String,404,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__cancel.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 405; @position = 18; @symbol_constdef = [dithering,405,18,27]; @symbol_type<0> = [String,405,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 408; @symbol_moduledef = [confirmation_icon_light__hint_reject,408,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 408; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 409; @position = 18; @symbol_constdef = [filename,409,18,26]; @symbol_type<0> = [String,409,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 410; @position = 18; @symbol_constdef = [dithering,410,18,27]; @symbol_type<0> = [String,410,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 413; @symbol_moduledef = [system_icon_light__about,413,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 413; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 414; @position = 18; @symbol_constdef = [filename,414,18,26]; @symbol_type<0> = [String,414,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__about.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 415; @position = 18; @symbol_constdef = [dithering,415,18,27]; @symbol_type<0> = [String,415,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 418; @symbol_moduledef = [system_size__toast_icon,418,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 418; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 419; @position = 18; @symbol_constdef = [scaleX,419,18,24]; @symbol_type<0> = [Number,419,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 420; @position = 18; @symbol_constdef = [scaleY,420,18,24]; @symbol_type<0> = [Number,420,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 421; @position = 18; @symbol_constdef = [scaleRelativeTo,421,18,33]; @symbol_type<0> = [String,421,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 424; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,424,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 424; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 425; @position = 18; @symbol_constdef = [exclude,425,18,25]; @symbol_type<0> = [Boolean,425,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 428; @symbol_moduledef = [confirmation_icon__hint_reject,428,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 428; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 429; @position = 18; @symbol_constdef = [filename,429,18,26]; @symbol_type<0> = [String,429,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 430; @position = 18; @symbol_constdef = [dithering,430,18,27]; @symbol_type<0> = [String,430,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 433; @symbol_moduledef = [system_icon_light__hint_action_menu,433,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 433; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 434; @position = 18; @symbol_constdef = [filename,434,18,26]; @symbol_type<0> = [String,434,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 435; @position = 18; @symbol_constdef = [dithering,435,18,27]; @symbol_type<0> = [String,435,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 438; @symbol_moduledef = [system_icon_light__hint_button_right_middle,438,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 438; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 439; @position = 18; @symbol_constdef = [exclude,439,18,25]; @symbol_type<0> = [Boolean,439,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 442; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,442,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 442; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 443; @position = 18; @symbol_constdef = [exclude,443,18,25]; @symbol_type<0> = [Boolean,443,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 446; @symbol_moduledef = [confirmation_loc__hint_reject,446,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 446; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 447; @position = 18; @symbol_constdef = [x,447,18,19]; @symbol_type<0> = [Number,447,23,29]; ]
+            const x as Number = 9;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 448; @position = 18; @symbol_constdef = [y,448,18,19]; @symbol_type<0> = [Number,448,23,29]; ]
+            const y as Number = 159;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 449; @position = 18; @symbol_constdef = [horizontalJustification,449,18,41]; @symbol_type<0> = [String,449,45,51]; ]
+            const horizontalJustification as String = "left";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 452; @symbol_moduledef = [confirmation_icon_dark__hint_delete,452,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 452; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 453; @position = 18; @symbol_constdef = [filename,453,18,26]; @symbol_type<0> = [String,453,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 454; @position = 18; @symbol_constdef = [dithering,454,18,27]; @symbol_type<0> = [String,454,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 457; @symbol_moduledef = [activity_color_dark__background,457,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 457; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 458; @position = 18; @symbol_constdef = [color,458,18,23]; @symbol_type<0> = [Number,458,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 459; @position = 18; @symbol_constdef = [background,459,18,28]; @symbol_type<0> = [Number,459,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 462; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,462,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 462; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 463; @position = 18; @symbol_constdef = [filename,463,18,26]; @symbol_type<0> = [String,463,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__hint_button_left_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 464; @position = 18; @symbol_constdef = [dithering,464,18,27]; @symbol_type<0> = [String,464,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 467; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,467,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 467; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 468; @position = 18; @symbol_constdef = [filename,468,18,26]; @symbol_type<0> = [String,468,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__hint_button_left_middle.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 469; @position = 18; @symbol_constdef = [dithering,469,18,27]; @symbol_type<0> = [String,469,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 472; @symbol_moduledef = [system_size__menu_icon,472,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 472; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 473; @position = 18; @symbol_constdef = [scaleX,473,18,24]; @symbol_type<0> = [Number,473,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 474; @position = 18; @symbol_constdef = [scaleY,474,18,24]; @symbol_type<0> = [Number,474,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 475; @position = 18; @symbol_constdef = [scaleRelativeTo,475,18,33]; @symbol_type<0> = [String,475,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 478; @symbol_moduledef = [system_icon_destructive__warning,478,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 478; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 479; @position = 18; @symbol_constdef = [filename,479,18,26]; @symbol_type<0> = [String,479,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_destructive__warning.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 480; @position = 18; @symbol_constdef = [dithering,480,18,27]; @symbol_type<0> = [String,480,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 483; @symbol_moduledef = [system_loc__hint_button_right_middle,483,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 483; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 484; @position = 18; @symbol_constdef = [exclude,484,18,25]; @symbol_type<0> = [Boolean,484,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 487; @symbol_moduledef = [system_icon_dark__cancel,487,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 487; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 488; @position = 18; @symbol_constdef = [filename,488,18,26]; @symbol_type<0> = [String,488,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__cancel.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [compress,489,18,26]; @symbol_type<0> = [String,489,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 490; @position = 18; @symbol_constdef = [dithering,490,18,27]; @symbol_type<0> = [String,490,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 491; @position = 18; @symbol_constdef = [automaticPalette,491,18,34]; @symbol_type<0> = [String,491,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 494; @symbol_moduledef = [prompt_size__body_with_title,494,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 494; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 495; @position = 18; @symbol_constdef = [width,495,18,23]; @symbol_type<0> = [Number,495,27,33]; ]
+            const width as Number = 192;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 496; @position = 18; @symbol_constdef = [height,496,18,24]; @symbol_type<0> = [Number,496,28,34]; ]
+            const height as Number = 144;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 499; @symbol_moduledef = [system_loc__hint_button_right_top,499,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 499; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 500; @position = 18; @symbol_constdef = [x,500,18,19]; @symbol_type<0> = [Number,500,23,29]; ]
+            const x as Number = 207;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 501; @position = 18; @symbol_constdef = [y,501,18,19]; @symbol_type<0> = [Number,501,23,29]; ]
+            const y as Number = 44;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 504; @symbol_moduledef = [system_color_light__text,504,15,39]; ]
+        module system_color_light__text {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 504; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 506 18 ]
+                symbol [ Graphics %tmp.43 506 31 39 ];
+                %tmp.43 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.44 506 40 57 ];
+                %tmp.44 = getv %tmp.43 :COLOR_TRANSPARENT;
+                putv self :background %tmp.44;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 505; @position = 18; @symbol_constdef = [color,505,18,23]; @symbol_type<0> = [Number,505,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 506; @position = 18; @symbol_constdef = [background,506,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 509; @symbol_moduledef = [system_icon_light__check,509,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 509; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 510; @position = 18; @symbol_constdef = [filename,510,18,26]; @symbol_type<0> = [String,510,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__check.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 511; @position = 18; @symbol_constdef = [dithering,511,18,27]; @symbol_type<0> = [String,511,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 514; @symbol_moduledef = [confirmation_input__reject,514,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 514; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 515 18 ]
+                symbol [ WatchUi %tmp.45 515 27 34 ];
+                %tmp.45 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.46 515 35 43 ];
+                %tmp.46 = getv %tmp.45 :KEY_DOWN;
+                putv self :button %tmp.46;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 515; @position = 18; @symbol_constdef = [button,515,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 518; @symbol_moduledef = [system_icon_light__revert,518,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 518; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 519; @position = 18; @symbol_constdef = [filename,519,18,26]; @symbol_type<0> = [String,519,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__revert.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 520; @position = 18; @symbol_constdef = [dithering,520,18,27]; @symbol_type<0> = [String,520,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 523; @symbol_moduledef = [system_size__subwindow,523,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 523; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 524; @position = 18; @symbol_constdef = [exclude,524,18,25]; @symbol_type<0> = [Boolean,524,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 527; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,527,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 527; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 528; @position = 18; @symbol_constdef = [filename,528,18,26]; @symbol_type<0> = [String,528,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__hint_button_left_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [dithering,529,18,27]; @symbol_type<0> = [String,529,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 532; @symbol_moduledef = [system_icon_dark__check,532,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 532; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 533; @position = 18; @symbol_constdef = [filename,533,18,26]; @symbol_type<0> = [String,533,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__check.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 534; @position = 18; @symbol_constdef = [compress,534,18,26]; @symbol_type<0> = [String,534,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 535; @position = 18; @symbol_constdef = [dithering,535,18,27]; @symbol_type<0> = [String,535,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 536; @position = 18; @symbol_constdef = [automaticPalette,536,18,34]; @symbol_type<0> = [String,536,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 539; @symbol_moduledef = [confirmation_loc__hint_keep,539,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 539; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [x,540,18,19]; @symbol_type<0> = [Number,540,23,29]; ]
+            const x as Number = 9;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 541; @position = 18; @symbol_constdef = [y,541,18,19]; @symbol_type<0> = [Number,541,23,29]; ]
+            const y as Number = 159;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 542; @position = 18; @symbol_constdef = [horizontalJustification,542,18,41]; @symbol_type<0> = [String,542,45,51]; ]
+            const horizontalJustification as String = "left";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 545; @symbol_moduledef = [confirmation_loc__hint_delete,545,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 545; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [x,546,18,19]; @symbol_type<0> = [Number,546,23,29]; ]
+            const x as Number = 193;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 547; @position = 18; @symbol_constdef = [y,547,18,19]; @symbol_type<0> = [Number,547,23,29]; ]
+            const y as Number = 44;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 550; @symbol_moduledef = [system_icon_positive__hint_action_menu,550,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 550; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 551; @position = 18; @symbol_constdef = [filename,551,18,26]; @symbol_type<0> = [String,551,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [dithering,552,18,27]; @symbol_type<0> = [String,552,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 555; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,555,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 555; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [exclude,556,18,25]; @symbol_type<0> = [Boolean,556,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 559; @symbol_moduledef = [system_icon_light__hint_button_left_middle,559,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 559; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 560; @position = 18; @symbol_constdef = [filename,560,18,26]; @symbol_type<0> = [String,560,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__hint_button_left_middle.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 561; @position = 18; @symbol_constdef = [dithering,561,18,27]; @symbol_type<0> = [String,561,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 564; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,564,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 564; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 565; @position = 18; @symbol_constdef = [filename,565,18,26]; @symbol_type<0> = [String,565,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 566; @position = 18; @symbol_constdef = [dithering,566,18,27]; @symbol_type<0> = [String,566,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 569; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,569,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 569; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 570; @position = 18; @symbol_constdef = [filename,570,18,26]; @symbol_type<0> = [String,570,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 571; @position = 18; @symbol_constdef = [dithering,571,18,27]; @symbol_type<0> = [String,571,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 574; @symbol_moduledef = [system_icon_dark__revert,574,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 574; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 575; @position = 18; @symbol_constdef = [filename,575,18,26]; @symbol_type<0> = [String,575,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__revert.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 576; @position = 18; @symbol_constdef = [compress,576,18,26]; @symbol_type<0> = [String,576,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 577; @position = 18; @symbol_constdef = [dithering,577,18,27]; @symbol_type<0> = [String,577,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 578; @position = 18; @symbol_constdef = [automaticPalette,578,18,34]; @symbol_type<0> = [String,578,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 581; @symbol_moduledef = [confirmation_icon_light__hint_delete,581,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 581; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 582; @position = 18; @symbol_constdef = [filename,582,18,26]; @symbol_type<0> = [String,582,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 583; @position = 18; @symbol_constdef = [dithering,583,18,27]; @symbol_type<0> = [String,583,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 586; @symbol_moduledef = [system_icon_dark__question,586,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 586; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 587; @position = 18; @symbol_constdef = [filename,587,18,26]; @symbol_type<0> = [String,587,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__question.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 588; @position = 18; @symbol_constdef = [compress,588,18,26]; @symbol_type<0> = [String,588,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 589; @position = 18; @symbol_constdef = [dithering,589,18,27]; @symbol_type<0> = [String,589,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 590; @position = 18; @symbol_constdef = [automaticPalette,590,18,34]; @symbol_type<0> = [String,590,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 593; @symbol_moduledef = [system_icon_light__discard,593,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 593; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 594; @position = 18; @symbol_constdef = [filename,594,18,26]; @symbol_type<0> = [String,594,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__discard.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [dithering,595,18,27]; @symbol_type<0> = [String,595,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 598; @symbol_moduledef = [device_info,598,15,26]; ]
+        module device_info {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 598; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 600 18 ]
+                symbol [ Toybox %tmp.48 600 32 38 ];
+                %tmp.48 = getv ? :Toybox;
+                symbol [ System %tmp.49 600 39 45 ];
+                %tmp.49 = getv %tmp.48 :System;
+                symbol [ SCREEN_SHAPE_ROUND %tmp.50 600 46 64 ];
+                %tmp.50 = getv %tmp.49 :SCREEN_SHAPE_ROUND;
+                putv self :screenShape %tmp.50;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 599; @position = 18; @symbol_constdef = [screenWidth,599,18,29]; @symbol_type<0> = [Number,599,33,39]; ]
+            const screenWidth as Number = 240;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 600; @position = 18; @symbol_constdef = [screenShape,600,18,29]; ]
+            const screenShape;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 601; @position = 18; @symbol_constdef = [hasNightMode,601,18,30]; @symbol_type<0> = [Boolean,601,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 602; @position = 18; @symbol_constdef = [hasGpu,602,18,24]; @symbol_type<0> = [Boolean,602,28,35]; ]
+            const hasGpu as Boolean = true;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [screenHeight,603,18,30]; @symbol_type<0> = [Number,603,34,40]; ]
+            const screenHeight as Number = 240;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 604; @position = 18; @symbol_constdef = [hasTouchScreen,604,18,32]; @symbol_type<0> = [Boolean,604,36,43]; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 605; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,605,18,44]; @symbol_type<0> = [Boolean,605,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 608; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,608,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 608; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 609; @position = 18; @symbol_constdef = [filename,609,18,26]; @symbol_type<0> = [String,609,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [dithering,610,18,27]; @symbol_type<0> = [String,610,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 613; @symbol_moduledef = [prompt_font__body_no_title,613,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 613; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 614 18 ]
+                symbol [ Graphics %tmp.51 614 34 42 ];
+                %tmp.51 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.52 614 43 62 ];
+                %tmp.52 = getv %tmp.51 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.53 614 63 71 ];
+                %tmp.53 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.54 614 72 92 ];
+                %tmp.54 = getv %tmp.53 :TEXT_JUSTIFY_VCENTER;
+                %tmp.55 = bitor %tmp.52 %tmp.54;
+                putv self :justification %tmp.55;
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 615 18 ]
+                symbol [ Graphics %tmp.56 615 25 33 ];
+                %tmp.56 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.57 615 34 43 ];
+                %tmp.57 = getv %tmp.56 :FONT_TINY;
+                putv self :font %tmp.57;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 614; @position = 18; @symbol_constdef = [justification,614,18,31]; ]
+            const justification;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 615; @position = 18; @symbol_constdef = [font,615,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 618; @symbol_moduledef = [prompt_size__title_icon,618,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 618; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 619; @position = 18; @symbol_constdef = [scaleX,619,18,24]; @symbol_type<0> = [Float,619,28,33]; ]
+            const scaleX as Float = 0.15;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 620; @position = 18; @symbol_constdef = [scaleRelativeTo,620,18,33]; @symbol_type<0> = [String,620,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 623; @symbol_moduledef = [system_icon_dark__warning,623,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 623; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 624; @position = 18; @symbol_constdef = [filename,624,18,26]; @symbol_type<0> = [String,624,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_dark__warning.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 625; @position = 18; @symbol_constdef = [compress,625,18,26]; @symbol_type<0> = [String,625,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 626; @position = 18; @symbol_constdef = [dithering,626,18,27]; @symbol_type<0> = [String,626,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 627; @position = 18; @symbol_constdef = [automaticPalette,627,18,34]; @symbol_type<0> = [String,627,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 630; @symbol_moduledef = [prompt_loc__title_icon,630,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 630; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 631; @position = 18; @symbol_constdef = [x,631,18,19]; @symbol_type<0> = [Number,631,23,29]; ]
+            const x as Number = 120;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 632; @position = 18; @symbol_constdef = [y,632,18,19]; @symbol_type<0> = [Number,632,23,29]; ]
+            const y as Number = 36;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 633; @position = 18; @symbol_constdef = [horizontalJustification,633,18,41]; @symbol_type<0> = [String,633,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 634; @position = 18; @symbol_constdef = [verticalJustification,634,18,39]; @symbol_type<0> = [String,634,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 637; @symbol_moduledef = [prompt_font_enhanced_readability__title,637,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 637; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 638; @position = 18; @symbol_constdef = [exclude,638,18,25]; @symbol_type<0> = [Boolean,638,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 641; @symbol_moduledef = [prompt_color_dark__body,641,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 641; ]
+            <init> {
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" 643 18 ]
+                symbol [ Graphics %tmp.58 643 31 39 ];
+                %tmp.58 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.59 643 40 57 ];
+                %tmp.59 = getv %tmp.58 :COLOR_TRANSPARENT;
+                putv self :background %tmp.59;
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 642; @position = 18; @symbol_constdef = [color,642,18,23]; @symbol_type<0> = [Number,642,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 643; @position = 18; @symbol_constdef = [background,643,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 646; @symbol_moduledef = [confirmation_icon__hint_delete,646,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 646; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 647; @position = 18; @symbol_constdef = [filename,647,18,26]; @symbol_type<0> = [String,647,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 648; @position = 18; @symbol_constdef = [dithering,648,18,27]; @symbol_type<0> = [String,648,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 651; @symbol_moduledef = [system_icon_light__hint_button_right_top,651,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 651; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [filename,652,18,26]; @symbol_type<0> = [String,652,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 653; @position = 18; @symbol_constdef = [dithering,653,18,27]; @symbol_type<0> = [String,653,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 656; @symbol_moduledef = [confirmation_size__body,656,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 656; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 657; @position = 18; @symbol_constdef = [width,657,18,23]; @symbol_type<0> = [Number,657,27,33]; ]
+            const width as Number = 144;
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 658; @position = 18; @symbol_constdef = [height,658,18,24]; @symbol_type<0> = [Number,658,28,34]; ]
+            const height as Number = 144;
+        }
+        [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 661; @symbol_moduledef = [system_icon_positive__check,661,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 661; ]
+            <init> {
+            }
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 662; @position = 18; @symbol_constdef = [filename,662,18,26]; @symbol_type<0> = [String,662,30,36]; ]
+            const filename as String = "/Users/mkrzysie/Library/Application Support/Garmin/ConnectIQ/Devices/fenix7spro/system_icon_positive__check.svg";
+            [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 663; @position = 18; @symbol_constdef = [dithering,663,18,27]; @symbol_type<0> = [String,663,31,37]; ]
+            const dithering as String = "none";
+        }
+    }
+}
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen"; @line = 1; ]
+<init> {
+}

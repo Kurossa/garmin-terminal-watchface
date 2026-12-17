@@ -1,0 +1,52 @@
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
+import Toybox.Application;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 4; @symbol_classdef = [TerminalApp,4,6,17]; @symbol_extends<0> = [Application,4,26,37]; @symbol_extends<1> = [AppBase,4,38,45]; ]
+class TerminalApp extends Application.AppBase {
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 5; @symbol_functiondef = [initialize,5,13,23]; ]
+    function initialize() as Void {
+_Users_mkrzysie_sources_private_garmin_terminal_watchface_source_TerminalApp_mc_5_26_7_4_start:
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" 6 8 ]
+        symbol [ AppBase %tmp.2 6 8 15 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 6 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_mkrzysie_sources_private_garmin_terminal_watchface_source_TerminalApp_mc_5_26_7_4_stop:
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 9; @symbol_functiondef = [getInitialView,9,13,27]; ]
+    function getInitialView() {
+_Users_mkrzysie_sources_private_garmin_terminal_watchface_source_TerminalApp_mc_9_30_11_4_start:
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" 10 8 ]
+        %tmp.1 = newa 1;
+        symbol [ TerminalView %tmp.5 10 21 33 ];
+        %tmp.5 = getv ? :TerminalView;
+        %tmp.2 = newc %tmp.5 ();
+        %tmp.6 = dup %tmp.1;
+        %tmp.7 = aputv %tmp.6 0 %tmp.2;
+        ret %tmp.7;
+_Users_mkrzysie_sources_private_garmin_terminal_watchface_source_TerminalApp_mc_9_30_11_4_stop:
+    }
+    [ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 13; @symbol_functiondef = [onSettingsChanged,13,13,30]; ]
+    function onSettingsChanged() as Void {
+_Users_mkrzysie_sources_private_garmin_terminal_watchface_source_TerminalApp_mc_13_41_15_4_start:
+[ "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" 14 8 ]
+        symbol [ WatchUi %tmp.1 14 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.2 14 16 29 ];
+        %tmp.2 = getv function %tmp.1 :requestUpdate;
+        invoke %tmp.1 %tmp.2();
+_Users_mkrzysie_sources_private_garmin_terminal_watchface_source_TerminalApp_mc_13_41_15_4_stop:
+    }
+}
+[ @file = "/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,11 @@
+<properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <property id="theme" type="number">0</property>
+    <property id="headerName" type="string">fenix</property>
+    <property id="fontStyle" type="number">0</property>
+    <property id="row1" type="number">1</property>
+    <property id="row2" type="number">2</property>
+    <property id="row3" type="number">3</property>
+    <property id="row4" type="number">13</property>
+    <property id="row5" type="number">10</property>
+    <property id="row6" type="number">11</property>
+</properties>

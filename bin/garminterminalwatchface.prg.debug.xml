@@ -1,0 +1,697 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="1" lineNum="16" parent="globals/TerminalView" pc="268435457" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/bin/gen/006-B4374-00/source/Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435469" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="3" lineNum="4" parent="globals/TerminalApp" pc="268435489" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="4" lineNum="263" parent="globals/TerminalView" pc="268435501" symbol="weatherRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="4" lineNum="265" parent="globals/TerminalView" pc="268435504" symbol="weatherRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="4" lineNum="266" parent="globals/TerminalView" pc="268435516" symbol="weatherRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="4" lineNum="267" parent="globals/TerminalView" pc="268435533" symbol="weatherRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="4" lineNum="269" parent="globals/TerminalView" pc="268435584" symbol="weatherRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="4" lineNum="270" parent="globals/TerminalView" pc="268435593" symbol="weatherRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="5" lineNum="191" parent="globals/TerminalView" pc="268435599" symbol="wholeNumber"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="5" lineNum="192" parent="globals/TerminalView" pc="268435601" symbol="wholeNumber"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="245" parent="globals/TerminalView" pc="268435642" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="247" parent="globals/TerminalView" pc="268435645" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="248" parent="globals/TerminalView" pc="268435662" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="249" parent="globals/TerminalView" pc="268435671" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="249" parent="globals/TerminalView" pc="268435691" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="250" parent="globals/TerminalView" pc="268435702" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="6" lineNum="251" parent="globals/TerminalView" pc="268435711" symbol="latestHeartRate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="273" parent="globals/TerminalView" pc="268435713" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="274" parent="globals/TerminalView" pc="268435715" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="274" parent="globals/TerminalView" pc="268435721" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="275" parent="globals/TerminalView" pc="268435727" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="275" parent="globals/TerminalView" pc="268435742" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="276" parent="globals/TerminalView" pc="268435748" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="276" parent="globals/TerminalView" pc="268435764" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="277" parent="globals/TerminalView" pc="268435770" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="277" parent="globals/TerminalView" pc="268435786" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="278" parent="globals/TerminalView" pc="268435792" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="278" parent="globals/TerminalView" pc="268435816" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="279" parent="globals/TerminalView" pc="268435822" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="279" parent="globals/TerminalView" pc="268435846" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="280" parent="globals/TerminalView" pc="268435852" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="280" parent="globals/TerminalView" pc="268435860" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="281" parent="globals/TerminalView" pc="268435866" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="281" parent="globals/TerminalView" pc="268435882" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="282" parent="globals/TerminalView" pc="268435888" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="282" parent="globals/TerminalView" pc="268435904" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="283" parent="globals/TerminalView" pc="268435910" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="283" parent="globals/TerminalView" pc="268435926" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="7" lineNum="284" parent="globals/TerminalView" pc="268435932" symbol="conditionName"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="8" lineNum="149" parent="globals/TerminalView" pc="268435938" symbol="drawClockColon"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="8" lineNum="150" parent="globals/TerminalView" pc="268435940" symbol="drawClockColon"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="8" lineNum="151" parent="globals/TerminalView" pc="268435954" symbol="drawClockColon"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="8" lineNum="152" parent="globals/TerminalView" pc="268435970" symbol="drawClockColon"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="9" lineNum="341" parent="globals/TerminalView" pc="268435987" symbol="percent"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="9" lineNum="342" parent="globals/TerminalView" pc="268435990" symbol="percent"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="9" lineNum="342" parent="globals/TerminalView" pc="268435997" symbol="percent"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="9" lineNum="343" parent="globals/TerminalView" pc="268435999" symbol="percent"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="9" lineNum="344" parent="globals/TerminalView" pc="268436009" symbol="percent"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="287" parent="globals/TerminalView" pc="268436025" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="289" parent="globals/TerminalView" pc="268436028" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="290" parent="globals/TerminalView" pc="268436040" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="290" parent="globals/TerminalView" pc="268436057" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="291" parent="globals/TerminalView" pc="268436063" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="292" parent="globals/TerminalView" pc="268436075" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="293" parent="globals/TerminalView" pc="268436097" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="294" parent="globals/TerminalView" pc="268436119" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="295" parent="globals/TerminalView" pc="268436145" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="296" parent="globals/TerminalView" pc="268436171" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="297" parent="globals/TerminalView" pc="268436189" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="10" lineNum="298" parent="globals/TerminalView" pc="268436198" symbol="sunRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="11" lineNum="77" parent="globals/TerminalView" pc="268436204" symbol="themeColors"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="11" lineNum="78" parent="globals/TerminalView" pc="268436207" symbol="themeColors"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="11" lineNum="79" parent="globals/TerminalView" pc="268436226" symbol="themeColors"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="11" lineNum="81" parent="globals/TerminalView" pc="268436234" symbol="themeColors"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="11" lineNum="83" parent="globals/TerminalView" pc="268436240" symbol="themeColors"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="12" lineNum="347" parent="globals/TerminalView" pc="268436246" symbol="progressBar"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="12" lineNum="348" parent="globals/TerminalView" pc="268436249" symbol="progressBar"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="12" lineNum="349" parent="globals/TerminalView" pc="268436271" symbol="progressBar"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="12" lineNum="350" parent="globals/TerminalView" pc="268436278" symbol="progressBar"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="12" lineNum="350" parent="globals/TerminalView" pc="268436289" symbol="progressBar"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="12" lineNum="351" parent="globals/TerminalView" pc="268436325" symbol="progressBar"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="13" lineNum="91" parent="globals/TerminalView" pc="268436328" symbol="configuredRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="13" lineNum="92" parent="globals/TerminalView" pc="268436331" symbol="configuredRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="13" lineNum="93" parent="globals/TerminalView" pc="268436347" symbol="configuredRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="13" lineNum="94" parent="globals/TerminalView" pc="268436377" symbol="configuredRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="13" lineNum="96" parent="globals/TerminalView" pc="268436380" symbol="configuredRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="182" parent="globals/TerminalView" pc="268436383" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="183" parent="globals/TerminalView" pc="268436386" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="184" parent="globals/TerminalView" pc="268436403" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="185" parent="globals/TerminalView" pc="268436423" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="186" parent="globals/TerminalView" pc="268436437" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="187" parent="globals/TerminalView" pc="268436464" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="14" lineNum="188" parent="globals/TerminalView" pc="268436485" symbol="drawSunArrow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="122" parent="globals/TerminalView" pc="268436510" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="123" parent="globals/TerminalView" pc="268436513" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="124" parent="globals/TerminalView" pc="268436525" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="125" parent="globals/TerminalView" pc="268436529" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="126" parent="globals/TerminalView" pc="268436533" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="127" parent="globals/TerminalView" pc="268436554" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="128" parent="globals/TerminalView" pc="268436575" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="129" parent="globals/TerminalView" pc="268436596" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="130" parent="globals/TerminalView" pc="268436600" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="131" parent="globals/TerminalView" pc="268436604" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="132" parent="globals/TerminalView" pc="268436608" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="133" parent="globals/TerminalView" pc="268436612" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="134" parent="globals/TerminalView" pc="268436627" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="135" parent="globals/TerminalView" pc="268436642" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="136" parent="globals/TerminalView" pc="268436657" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="137" parent="globals/TerminalView" pc="268436676" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="138" parent="globals/TerminalView" pc="268436686" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="139" parent="globals/TerminalView" pc="268436696" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="140" parent="globals/TerminalView" pc="268436706" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="142" parent="globals/TerminalView" pc="268436725" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="143" parent="globals/TerminalView" pc="268436749" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="144" parent="globals/TerminalView" pc="268436788" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="145" parent="globals/TerminalView" pc="268436812" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="15" lineNum="146" parent="globals/TerminalView" pc="268436848" symbol="drawClock"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="172" parent="globals/TerminalView" pc="268436891" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="173" parent="globals/TerminalView" pc="268436894" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="174" parent="globals/TerminalView" pc="268436916" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="175" parent="globals/TerminalView" pc="268436937" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="177" parent="globals/TerminalView" pc="268436964" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="178" parent="globals/TerminalView" pc="268436985" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="16" lineNum="179" parent="globals/TerminalView" pc="268437006" symbol="drawSunTimes"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="17" lineNum="86" parent="globals/TerminalView" pc="268437034" symbol="drawLeftText"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="17" lineNum="87" parent="globals/TerminalView" pc="268437036" symbol="drawLeftText"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="17" lineNum="88" parent="globals/TerminalView" pc="268437050" symbol="drawLeftText"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="18" lineNum="301" parent="globals/TerminalView" pc="268437071" symbol="clockText"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="18" lineNum="302" parent="globals/TerminalView" pc="268437074" symbol="clockText"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="18" lineNum="303" parent="globals/TerminalView" pc="268437091" symbol="clockText"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="327" parent="globals/TerminalView" pc="268437137" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="329" parent="globals/TerminalView" pc="268437140" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="330" parent="globals/TerminalView" pc="268437152" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="331" parent="globals/TerminalView" pc="268437161" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="332" parent="globals/TerminalView" pc="268437167" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="333" parent="globals/TerminalView" pc="268437192" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="335" parent="globals/TerminalView" pc="268437200" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="337" parent="globals/TerminalView" pc="268437215" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="19" lineNum="338" parent="globals/TerminalView" pc="268437224" symbol="notificationCount"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="99" parent="globals/TerminalView" pc="268437226" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="100" parent="globals/TerminalView" pc="268437229" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="101" parent="globals/TerminalView" pc="268437236" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="102" parent="globals/TerminalView" pc="268437255" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="103" parent="globals/TerminalView" pc="268437284" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="105" parent="globals/TerminalView" pc="268437291" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="106" parent="globals/TerminalView" pc="268437306" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="108" parent="globals/TerminalView" pc="268437324" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="109" parent="globals/TerminalView" pc="268437340" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="110" parent="globals/TerminalView" pc="268437359" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="112" parent="globals/TerminalView" pc="268437368" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="113" parent="globals/TerminalView" pc="268437375" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="114" parent="globals/TerminalView" pc="268437420" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="116" parent="globals/TerminalView" pc="268437455" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="117" parent="globals/TerminalView" pc="268437476" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="118" parent="globals/TerminalView" pc="268437486" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="20" lineNum="119" parent="globals/TerminalView" pc="268437510" symbol="drawHeader"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="195" parent="globals/TerminalView" pc="268437541" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="196" parent="globals/TerminalView" pc="268437544" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="197" parent="globals/TerminalView" pc="268437552" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="198" parent="globals/TerminalView" pc="268437560" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="200" parent="globals/TerminalView" pc="268437587" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="201" parent="globals/TerminalView" pc="268437595" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="202" parent="globals/TerminalView" pc="268437603" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="204" parent="globals/TerminalView" pc="268437629" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="205" parent="globals/TerminalView" pc="268437637" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="206" parent="globals/TerminalView" pc="268437659" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="207" parent="globals/TerminalView" pc="268437694" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="209" parent="globals/TerminalView" pc="268437730" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="210" parent="globals/TerminalView" pc="268437738" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="211" parent="globals/TerminalView" pc="268437746" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="213" parent="globals/TerminalView" pc="268437778" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="214" parent="globals/TerminalView" pc="268437786" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="215" parent="globals/TerminalView" pc="268437794" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="217" parent="globals/TerminalView" pc="268437820" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="218" parent="globals/TerminalView" pc="268437828" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="220" parent="globals/TerminalView" pc="268437859" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="221" parent="globals/TerminalView" pc="268437867" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="222" parent="globals/TerminalView" pc="268437895" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="224" parent="globals/TerminalView" pc="268437926" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="225" parent="globals/TerminalView" pc="268437934" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="226" parent="globals/TerminalView" pc="268437956" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="227" parent="globals/TerminalView" pc="268437990" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="229" parent="globals/TerminalView" pc="268438026" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="230" parent="globals/TerminalView" pc="268438034" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="232" parent="globals/TerminalView" pc="268438065" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="232" parent="globals/TerminalView" pc="268438073" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="233" parent="globals/TerminalView" pc="268438080" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="233" parent="globals/TerminalView" pc="268438088" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="234" parent="globals/TerminalView" pc="268438095" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="235" parent="globals/TerminalView" pc="268438103" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="236" parent="globals/TerminalView" pc="268438120" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="238" parent="globals/TerminalView" pc="268438147" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="239" parent="globals/TerminalView" pc="268438155" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="240" parent="globals/TerminalView" pc="268438172" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="21" lineNum="242" parent="globals/TerminalView" pc="268438199" symbol="getRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="254" parent="globals/TerminalView" pc="268438201" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="256" parent="globals/TerminalView" pc="268438204" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="257" parent="globals/TerminalView" pc="268438231" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="258" parent="globals/TerminalView" pc="268438240" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="258" parent="globals/TerminalView" pc="268438246" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="259" parent="globals/TerminalView" pc="268438257" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="22" lineNum="260" parent="globals/TerminalView" pc="268438266" symbol="latestBodyBattery"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="155" parent="globals/TerminalView" pc="268438268" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="156" parent="globals/TerminalView" pc="268438271" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="157" parent="globals/TerminalView" pc="268438277" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="158" parent="globals/TerminalView" pc="268438284" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="159" parent="globals/TerminalView" pc="268438291" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="160" parent="globals/TerminalView" pc="268438295" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="161" parent="globals/TerminalView" pc="268438319" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="162" parent="globals/TerminalView" pc="268438332" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="163" parent="globals/TerminalView" pc="268438358" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="165" parent="globals/TerminalView" pc="268438359" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="166" parent="globals/TerminalView" pc="268438383" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="167" parent="globals/TerminalView" pc="268438389" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="23" lineNum="168" parent="globals/TerminalView" pc="268438410" symbol="drawRow"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="24" lineNum="33" parent="globals/TerminalView" pc="268438457" symbol="initialize"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="24" lineNum="34" parent="globals/TerminalView" pc="268438459" symbol="initialize"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="306" parent="globals/TerminalView" pc="268438472" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="307" parent="globals/TerminalView" pc="268438475" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="308" parent="globals/TerminalView" pc="268438482" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="309" parent="globals/TerminalView" pc="268438515" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="310" parent="globals/TerminalView" pc="268438537" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="311" parent="globals/TerminalView" pc="268438550" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="312" parent="globals/TerminalView" pc="268438565" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="313" parent="globals/TerminalView" pc="268438580" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="314" parent="globals/TerminalView" pc="268438602" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="315" parent="globals/TerminalView" pc="268438617" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="316" parent="globals/TerminalView" pc="268438621" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="317" parent="globals/TerminalView" pc="268438637" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="318" parent="globals/TerminalView" pc="268438647" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="320" parent="globals/TerminalView" pc="268438654" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="321" parent="globals/TerminalView" pc="268438678" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="322" parent="globals/TerminalView" pc="268438688" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="323" parent="globals/TerminalView" pc="268438712" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="25" lineNum="324" parent="globals/TerminalView" pc="268438722" symbol="drawFooter"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="37" parent="globals/TerminalView" pc="268438747" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="38" parent="globals/TerminalView" pc="268438750" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="39" parent="globals/TerminalView" pc="268438759" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="40" parent="globals/TerminalView" pc="268438768" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="41" parent="globals/TerminalView" pc="268438776" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="42" parent="globals/TerminalView" pc="268438798" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="43" parent="globals/TerminalView" pc="268438812" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="45" parent="globals/TerminalView" pc="268438850" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="46" parent="globals/TerminalView" pc="268438866" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="47" parent="globals/TerminalView" pc="268438883" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="48" parent="globals/TerminalView" pc="268438902" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="50" parent="globals/TerminalView" pc="268438910" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="51" parent="globals/TerminalView" pc="268438927" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="53" parent="globals/TerminalView" pc="268438942" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="54" parent="globals/TerminalView" pc="268438968" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="55" parent="globals/TerminalView" pc="268439015" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="57" parent="globals/TerminalView" pc="268439039" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="58" parent="globals/TerminalView" pc="268439051" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="59" parent="globals/TerminalView" pc="268439063" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="68" parent="globals/TerminalView" pc="268439249" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="69" parent="globals/TerminalView" pc="268439253" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="70" parent="globals/TerminalView" pc="268439269" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="70" parent="globals/TerminalView" pc="268439278" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="71" parent="globals/TerminalView" pc="268439300" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalView.mc" id="26" lineNum="74" parent="globals/TerminalView" pc="268439317" symbol="onUpdate"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="27" lineNum="13" parent="globals/TerminalApp" pc="268439339" symbol="onSettingsChanged"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="27" lineNum="14" parent="globals/TerminalApp" pc="268439341" symbol="onSettingsChanged"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="28" lineNum="9" parent="globals/TerminalApp" pc="268439353" symbol="getInitialView"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="28" lineNum="10" parent="globals/TerminalApp" pc="268439355" symbol="getInitialView"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="29" lineNum="5" parent="globals/TerminalApp" pc="268439381" symbol="initialize"/>
+        <entry filename="/Users/mkrzysie/sources/private/garmin-terminal-watchface/source/TerminalApp.mc" id="29" lineNum="6" parent="globals/TerminalApp" pc="268439383" symbol="initialize"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry field="true" id="29" symbol="TerminalMonoText"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="48" symbol="Row6Title"/>
+        <entry field="true" id="43" symbol="Row1Title"/>
+        <entry id="9" method="true" symbol="conditionName"/>
+        <entry id="24" method="true" symbol="sunRow"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="23" method="true" symbol="progressBar"/>
+        <entry field="true" id="49" symbol="Steps"/>
+        <entry id="11" method="true" symbol="drawClock"/>
+        <entry id="10" method="true" symbol="configuredRow"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry field="true" id="42" symbol="Off"/>
+        <entry field="true" id="45" symbol="Row3Title"/>
+        <entry field="true" id="51" symbol="SunTimes"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry id="8388647" module="true" symbol="UserProfile"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="47" symbol="Row5Title"/>
+        <entry id="7" object="true" symbol="TerminalView"/>
+        <entry field="true" id="41" symbol="HeartRate"/>
+        <entry id="22" method="true" symbol="percent"/>
+        <entry field="true" id="30" symbol="AppName"/>
+        <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+        <entry field="true" id="33" symbol="BodyBattery"/>
+        <entry id="8" method="true" symbol="clockText"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="31" symbol="BatteryDays"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry field="true" id="37" symbol="FontGarmin"/>
+        <entry field="true" id="35" symbol="Distance"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="27" method="true" symbol="wholeNumber"/>
+        <entry id="26" method="true" symbol="weatherRow"/>
+        <entry id="25" method="true" symbol="themeColors"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="8391489" module="true" symbol="Weather"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry field="true" id="50" symbol="Stress"/>
+        <entry field="true" id="32" symbol="BatteryPercent"/>
+        <entry id="19" method="true" symbol="latestBodyBattery"/>
+        <entry id="6" object="true" symbol="TerminalApp"/>
+        <entry field="true" id="40" symbol="HeaderNameTitle"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="14" method="true" symbol="drawLeftText"/>
+        <entry field="true" id="44" symbol="Row2Title"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="21" symbol="monoTextFont"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry field="true" id="46" symbol="Row4Title"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="28" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="12" method="true" symbol="drawClockColon"/>
+        <entry field="true" id="55" symbol="Vo2Cycling"/>
+        <entry id="15" method="true" symbol="drawRow"/>
+        <entry id="16" method="true" symbol="drawSunArrow"/>
+        <entry id="20" method="true" symbol="latestHeartRate"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8391962" module="true" symbol="Complications"/>
+        <entry field="true" id="36" symbol="Floors"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="18" method="true" symbol="getRow"/>
+        <entry field="true" id="56" symbol="Vo2Running"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry field="true" id="53" symbol="ThemeSolarizedLight"/>
+        <entry id="13" method="true" symbol="drawHeader"/>
+        <entry id="8389808" symbol="period"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry id="17" method="true" symbol="drawSunTimes"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389781" module="true" symbol="SensorHistory"/>
+        <entry field="true" id="54" symbol="ThemeTitle"/>
+        <entry field="true" id="34" symbol="Calories"/>
+        <entry id="8388642" module="true" symbol="Position"/>
+        <entry field="true" id="52" symbol="ThemeDark"/>
+        <entry id="8390741" method="true" symbol="drawFooter"/>
+        <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
+        <entry field="true" id="39" symbol="FontStyleTitle"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="38" symbol="FontMonospace"/>
+        <entry field="true" id="8389584" method="true" symbol="notificationCount"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268435580" name="conditions" stackId="1" startPc="268435504"/>
+        <entry endPc="268435591" name="e" stackId="2" startPc="268435584"/>
+        <entry arg="true" endPc="268435641" name="value" stackId="1" startPc="268435599"/>
+        <entry endPc="268435698" name="it" stackId="1" startPc="268435645"/>
+        <entry endPc="268435698" name="sample" stackId="2" startPc="268435645"/>
+        <entry endPc="268435709" name="e" stackId="3" startPc="268435702"/>
+        <entry arg="true" endPc="268435937" name="condition" stackId="1" startPc="268435713"/>
+        <entry arg="true" endPc="268435986" name="dc" stackId="1" startPc="268435938"/>
+        <entry arg="true" endPc="268435986" name="x" stackId="2" startPc="268435938"/>
+        <entry arg="true" endPc="268435986" name="top" stackId="3" startPc="268435938"/>
+        <entry arg="true" endPc="268435986" name="bottom" stackId="4" startPc="268435938"/>
+        <entry arg="true" endPc="268435986" name="radius" stackId="5" startPc="268435938"/>
+        <entry arg="true" endPc="268435986" name="color" stackId="6" startPc="268435938"/>
+        <entry arg="true" endPc="268436024" name="value" stackId="1" startPc="268435987"/>
+        <entry arg="true" endPc="268436024" name="goal" stackId="2" startPc="268435987"/>
+        <entry endPc="268436024" name="p" stackId="3" startPc="268435990"/>
+        <entry endPc="268436188" name="positionInfo" stackId="1" startPc="268436028"/>
+        <entry endPc="268436188" name="now" stackId="2" startPc="268436028"/>
+        <entry endPc="268436188" name="sunrise" stackId="3" startPc="268436028"/>
+        <entry endPc="268436188" name="sunset" stackId="4" startPc="268436028"/>
+        <entry endPc="268436188" name="riseText" stackId="5" startPc="268436028"/>
+        <entry endPc="268436188" name="setText" stackId="6" startPc="268436028"/>
+        <entry endPc="268436196" name="e" stackId="7" startPc="268436189"/>
+        <entry endPc="268436245" name="theme" stackId="1" startPc="268436207"/>
+        <entry arg="true" endPc="268436327" name="p" stackId="1" startPc="268436246"/>
+        <entry arg="true" endPc="268436327" name="width" stackId="2" startPc="268436246"/>
+        <entry endPc="268436327" name="filled" stackId="3" startPc="268436249"/>
+        <entry endPc="268436327" name="result" stackId="4" startPc="268436249"/>
+        <entry endPc="268436324" name="i" stackId="5" startPc="268436289"/>
+        <entry arg="true" endPc="268436382" name="key" stackId="1" startPc="268436328"/>
+        <entry arg="true" endPc="268436382" name="defaultValue" stackId="2" startPc="268436328"/>
+        <entry endPc="268436382" name="value" stackId="3" startPc="268436331"/>
+        <entry arg="true" endPc="268436509" name="dc" stackId="1" startPc="268436383"/>
+        <entry arg="true" endPc="268436509" name="x" stackId="2" startPc="268436383"/>
+        <entry arg="true" endPc="268436509" name="y" stackId="3" startPc="268436383"/>
+        <entry arg="true" endPc="268436509" name="up" stackId="4" startPc="268436383"/>
+        <entry arg="true" endPc="268436509" name="color" stackId="5" startPc="268436383"/>
+        <entry endPc="268436508" name="tip" stackId="6" startPc="268436386"/>
+        <entry endPc="268436508" name="wings" stackId="7" startPc="268436386"/>
+        <entry arg="true" endPc="268436890" name="dc" stackId="1" startPc="268436510"/>
+        <entry arg="true" endPc="268436890" name="width" stackId="2" startPc="268436510"/>
+        <entry arg="true" endPc="268436890" name="colors" stackId="3" startPc="268436510"/>
+        <entry endPc="268436889" name="clock" stackId="4" startPc="268436513"/>
+        <entry endPc="268436889" name="font" stackId="5" startPc="268436513"/>
+        <entry endPc="268436889" name="secondsFont" stackId="6" startPc="268436513"/>
+        <entry endPc="268436889" name="hours" stackId="7" startPc="268436513"/>
+        <entry endPc="268436889" name="minutes" stackId="8" startPc="268436513"/>
+        <entry endPc="268436889" name="seconds" stackId="9" startPc="268436513"/>
+        <entry endPc="268436889" name="baseline" stackId="10" startPc="268436513"/>
+        <entry endPc="268436889" name="colonWidth" stackId="11" startPc="268436513"/>
+        <entry endPc="268436889" name="secondsColonWidth" stackId="12" startPc="268436513"/>
+        <entry endPc="268436889" name="gap" stackId="13" startPc="268436513"/>
+        <entry endPc="268436889" name="hourWidth" stackId="14" startPc="268436513"/>
+        <entry endPc="268436889" name="minuteWidth" stackId="15" startPc="268436513"/>
+        <entry endPc="268436889" name="secondsWidth" stackId="16" startPc="268436513"/>
+        <entry endPc="268436889" name="total" stackId="17" startPc="268436513"/>
+        <entry endPc="268436889" name="hourX" stackId="18" startPc="268436513"/>
+        <entry endPc="268436889" name="minuteX" stackId="19" startPc="268436513"/>
+        <entry endPc="268436889" name="secondsColonX" stackId="20" startPc="268436513"/>
+        <entry endPc="268436889" name="timeY" stackId="21" startPc="268436513"/>
+        <entry arg="true" endPc="268437033" name="dc" stackId="1" startPc="268436891"/>
+        <entry arg="true" endPc="268437033" name="x" stackId="2" startPc="268436891"/>
+        <entry arg="true" endPc="268437033" name="y" stackId="3" startPc="268436891"/>
+        <entry arg="true" endPc="268437033" name="font" stackId="4" startPc="268436891"/>
+        <entry arg="true" endPc="268437033" name="sunrise" stackId="5" startPc="268436891"/>
+        <entry arg="true" endPc="268437033" name="sunset" stackId="6" startPc="268436891"/>
+        <entry arg="true" endPc="268437033" name="colors" stackId="7" startPc="268436891"/>
+        <entry endPc="268437032" name="arrowY" stackId="8" startPc="268436894"/>
+        <entry endPc="268437032" name="sunsetX" stackId="9" startPc="268436894"/>
+        <entry arg="true" endPc="268437070" name="dc" stackId="1" startPc="268437034"/>
+        <entry arg="true" endPc="268437070" name="x" stackId="2" startPc="268437034"/>
+        <entry arg="true" endPc="268437070" name="y" stackId="3" startPc="268437034"/>
+        <entry arg="true" endPc="268437070" name="font" stackId="4" startPc="268437034"/>
+        <entry arg="true" endPc="268437070" name="text" stackId="5" startPc="268437034"/>
+        <entry arg="true" endPc="268437070" name="foreground" stackId="6" startPc="268437034"/>
+        <entry arg="true" endPc="268437136" name="moment" stackId="1" startPc="268437071"/>
+        <entry endPc="268437136" name="parts" stackId="2" startPc="268437074"/>
+        <entry endPc="268437211" name="iterator" stackId="1" startPc="268437140"/>
+        <entry endPc="268437211" name="complication" stackId="2" startPc="268437140"/>
+        <entry endPc="268437222" name="e" stackId="3" startPc="268437215"/>
+        <entry arg="true" endPc="268437540" name="dc" stackId="1" startPc="268437226"/>
+        <entry arg="true" endPc="268437540" name="width" stackId="2" startPc="268437226"/>
+        <entry arg="true" endPc="268437540" name="font" stackId="3" startPc="268437226"/>
+        <entry arg="true" endPc="268437540" name="colors" stackId="4" startPc="268437226"/>
+        <entry endPc="268437539" name="prefix" stackId="5" startPc="268437229"/>
+        <entry endPc="268437539" name="name" stackId="6" startPc="268437229"/>
+        <entry endPc="268437539" name="prefixWidth" stackId="7" startPc="268437229"/>
+        <entry endPc="268437539" name="gap" stackId="8" startPc="268437229"/>
+        <entry endPc="268437539" name="maxNameWidth" stackId="9" startPc="268437229"/>
+        <entry endPc="268437454" name="end" stackId="10" startPc="268437359"/>
+        <entry endPc="268437539" name="total" stackId="11" startPc="268437229"/>
+        <entry endPc="268437539" name="x" stackId="12" startPc="268437229"/>
+        <entry arg="true" endPc="268438200" name="index" stackId="1" startPc="268437541"/>
+        <entry arg="true" endPc="268438200" name="info" stackId="2" startPc="268437541"/>
+        <entry arg="true" endPc="268438200" name="stats" stackId="3" startPc="268437541"/>
+        <entry endPc="268437586" name="hr" stackId="4" startPc="268437552"/>
+        <entry endPc="268437628" name="body" stackId="5" startPc="268437595"/>
+        <entry endPc="268437729" name="steps" stackId="6" startPc="268437637"/>
+        <entry endPc="268437729" name="goal" stackId="7" startPc="268437637"/>
+        <entry endPc="268437777" name="battery" stackId="8" startPc="268437738"/>
+        <entry endPc="268437819" name="stress" stackId="9" startPc="268437786"/>
+        <entry endPc="268437925" name="km" stackId="10" startPc="268437867"/>
+        <entry endPc="268438025" name="floors" stackId="11" startPc="268437934"/>
+        <entry endPc="268438025" name="floorGoal" stackId="12" startPc="268437934"/>
+        <entry endPc="268438146" name="runningVo2" stackId="13" startPc="268438103"/>
+        <entry endPc="268438198" name="cyclingVo2" stackId="14" startPc="268438155"/>
+        <entry endPc="268438253" name="it" stackId="1" startPc="268438204"/>
+        <entry endPc="268438253" name="sample" stackId="2" startPc="268438204"/>
+        <entry endPc="268438264" name="e" stackId="3" startPc="268438257"/>
+        <entry arg="true" endPc="268438456" name="dc" stackId="1" startPc="268438268"/>
+        <entry arg="true" endPc="268438456" name="row" stackId="2" startPc="268438268"/>
+        <entry arg="true" endPc="268438456" name="y" stackId="3" startPc="268438268"/>
+        <entry arg="true" endPc="268438456" name="font" stackId="4" startPc="268438268"/>
+        <entry arg="true" endPc="268438456" name="colors" stackId="5" startPc="268438268"/>
+        <entry endPc="268438455" name="label" stackId="6" startPc="268438271"/>
+        <entry endPc="268438455" name="value" stackId="7" startPc="268438271"/>
+        <entry endPc="268438455" name="progress" stackId="8" startPc="268438271"/>
+        <entry endPc="268438455" name="valueX" stackId="9" startPc="268438271"/>
+        <entry endPc="268438455" name="barX" stackId="10" startPc="268438389"/>
+        <entry arg="true" endPc="268438746" name="dc" stackId="1" startPc="268438472"/>
+        <entry arg="true" endPc="268438746" name="width" stackId="2" startPc="268438472"/>
+        <entry arg="true" endPc="268438746" name="height" stackId="3" startPc="268438472"/>
+        <entry arg="true" endPc="268438746" name="stats" stackId="4" startPc="268438472"/>
+        <entry arg="true" endPc="268438746" name="font" stackId="5" startPc="268438472"/>
+        <entry arg="true" endPc="268438746" name="colors" stackId="6" startPc="268438472"/>
+        <entry endPc="268438745" name="prompt" stackId="7" startPc="268438475"/>
+        <entry endPc="268438745" name="connection" stackId="8" startPc="268438475"/>
+        <entry endPc="268438745" name="messageText" stackId="9" startPc="268438475"/>
+        <entry endPc="268438745" name="statusText" stackId="10" startPc="268438475"/>
+        <entry endPc="268438745" name="promptWidth" stackId="11" startPc="268438475"/>
+        <entry endPc="268438745" name="statusWidth" stackId="12" startPc="268438475"/>
+        <entry endPc="268438745" name="batteryText" stackId="13" startPc="268438475"/>
+        <entry endPc="268438745" name="batteryWidth" stackId="14" startPc="268438475"/>
+        <entry endPc="268438745" name="gap" stackId="15" startPc="268438475"/>
+        <entry endPc="268438745" name="total" stackId="16" startPc="268438475"/>
+        <entry endPc="268438745" name="x" stackId="17" startPc="268438475"/>
+        <entry endPc="268438745" name="y" stackId="18" startPc="268438475"/>
+        <entry arg="true" endPc="268439338" name="dc" stackId="1" startPc="268438747"/>
+        <entry endPc="268439337" name="width" stackId="2" startPc="268438750"/>
+        <entry endPc="268439337" name="height" stackId="3" startPc="268438750"/>
+        <entry endPc="268439337" name="colors" stackId="4" startPc="268438750"/>
+        <entry endPc="268439337" name="useMonospace" stackId="5" startPc="268438750"/>
+        <entry endPc="268439337" name="textFont" stackId="6" startPc="268438750"/>
+        <entry endPc="268439337" name="statusFont" stackId="7" startPc="268438750"/>
+        <entry endPc="268439337" name="date" stackId="8" startPc="268438750"/>
+        <entry endPc="268439337" name="dateText" stackId="9" startPc="268438750"/>
+        <entry endPc="268439337" name="info" stackId="10" startPc="268438750"/>
+        <entry endPc="268439337" name="stats" stackId="11" startPc="268438750"/>
+        <entry endPc="268439337" name="rows" stackId="12" startPc="268438750"/>
+        <entry endPc="268439337" name="y" stackId="13" startPc="268438750"/>
+        <entry endPc="268439316" name="i" stackId="14" startPc="268439269"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B4374-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ThemeDark"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BatteryPercent"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Row2Title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Row5Title"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="TerminalMonoText"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Off"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Vo2Running"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="FontStyleTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Calories"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="HeaderNameTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Floors"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ThemeTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ThemeSolarizedLight"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="SunTimes"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Row3Title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="HeartRate"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="FontGarmin"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Vo2Cycling"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Row6Title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Stress"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BatteryDays"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BodyBattery"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Row4Title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Weather"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Row1Title"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Steps"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="FontMonospace"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Distance"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/TerminalView" offset="116" parentId="globals" symbolId="TerminalView" type="class"/>
+        <dataEntry label="globals/Rez" offset="367" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/TerminalApp" offset="420" parentId="globals" symbolId="TerminalApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="482" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="517" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="552" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435468" name="&lt;init&gt;" parent="TerminalView" startPc="268435457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435488" name="&lt;init&gt;" parent="Rez" startPc="268435469">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435500" name="&lt;init&gt;" parent="TerminalApp" startPc="268435489">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435598" name="weatherRow" parent="TerminalView" startPc="268435501">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435641" name="wholeNumber" parent="TerminalView" startPc="268435599">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435712" name="latestHeartRate" parent="TerminalView" startPc="268435642">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435937" name="conditionName" parent="TerminalView" startPc="268435713">
+            <param id="condition"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435986" name="drawClockColon" parent="TerminalView" startPc="268435938">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="top"/>
+            <param id="bottom"/>
+            <param id="radius"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436024" name="percent" parent="TerminalView" startPc="268435987">
+            <param id="value"/>
+            <param id="goal"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436203" name="sunRow" parent="TerminalView" startPc="268436025">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436245" name="themeColors" parent="TerminalView" startPc="268436204">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436327" name="progressBar" parent="TerminalView" startPc="268436246">
+            <param id="p"/>
+            <param id="width"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436382" name="configuredRow" parent="TerminalView" startPc="268436328">
+            <param id="key"/>
+            <param id="defaultValue"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436509" name="drawSunArrow" parent="TerminalView" startPc="268436383">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="up"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436890" name="drawClock" parent="TerminalView" startPc="268436510">
+            <param id="dc"/>
+            <param id="width"/>
+            <param id="colors"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437033" name="drawSunTimes" parent="TerminalView" startPc="268436891">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="font"/>
+            <param id="sunrise"/>
+            <param id="sunset"/>
+            <param id="colors"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437070" name="drawLeftText" parent="TerminalView" startPc="268437034">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="font"/>
+            <param id="text"/>
+            <param id="foreground"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437136" name="clockText" parent="TerminalView" startPc="268437071">
+            <param id="moment"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437225" name="notificationCount" parent="TerminalView" startPc="268437137">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437540" name="drawHeader" parent="TerminalView" startPc="268437226">
+            <param id="dc"/>
+            <param id="width"/>
+            <param id="font"/>
+            <param id="colors"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438200" name="getRow" parent="TerminalView" startPc="268437541">
+            <param id="index"/>
+            <param id="info"/>
+            <param id="stats"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438267" name="latestBodyBattery" parent="TerminalView" startPc="268438201">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438456" name="drawRow" parent="TerminalView" startPc="268438268">
+            <param id="dc"/>
+            <param id="row"/>
+            <param id="y"/>
+            <param id="font"/>
+            <param id="colors"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438471" name="initialize" parent="TerminalView" startPc="268438457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438746" name="drawFooter" parent="TerminalView" startPc="268438472">
+            <param id="dc"/>
+            <param id="width"/>
+            <param id="height"/>
+            <param id="stats"/>
+            <param id="font"/>
+            <param id="colors"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439338" name="onUpdate" parent="TerminalView" startPc="268438747">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439352" name="onSettingsChanged" parent="TerminalApp" startPc="268439339">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439380" name="getInitialView" parent="TerminalApp" startPc="268439353">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439395" name="initialize" parent="TerminalApp" startPc="268439381">
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

@@ -1,0 +1,125 @@
+<settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <setting propertyKey="@Properties.theme" title="@Strings.ThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeDark</listEntry>
+            <listEntry value="1">@Strings.ThemeSolarizedLight</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.headerName" title="@Strings.HeaderNameTitle">
+        <settingConfig type="alphaNumeric" maxLength="16" />
+    </setting>
+    <setting propertyKey="@Properties.fontStyle" title="@Strings.FontStyleTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FontGarmin</listEntry>
+            <listEntry value="1">@Strings.FontMonospace</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.row1" title="@Strings.Row1Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Off</listEntry>
+            <listEntry value="1">@Strings.HeartRate</listEntry>
+            <listEntry value="2">@Strings.BodyBattery</listEntry>
+            <listEntry value="3">@Strings.Steps</listEntry>
+            <listEntry value="4">@Strings.BatteryPercent</listEntry>
+            <listEntry value="5">@Strings.Stress</listEntry>
+            <listEntry value="6">@Strings.Calories</listEntry>
+            <listEntry value="7">@Strings.Distance</listEntry>
+            <listEntry value="8">@Strings.Floors</listEntry>
+            <listEntry value="9">@Strings.BatteryDays</listEntry>
+            <listEntry value="10">@Strings.Weather</listEntry>
+            <listEntry value="11">@Strings.SunTimes</listEntry>
+            <listEntry value="12">@Strings.Vo2Running</listEntry>
+            <listEntry value="13">@Strings.Vo2Cycling</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.row2" title="@Strings.Row2Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Off</listEntry>
+            <listEntry value="1">@Strings.HeartRate</listEntry>
+            <listEntry value="2">@Strings.BodyBattery</listEntry>
+            <listEntry value="3">@Strings.Steps</listEntry>
+            <listEntry value="4">@Strings.BatteryPercent</listEntry>
+            <listEntry value="5">@Strings.Stress</listEntry>
+            <listEntry value="6">@Strings.Calories</listEntry>
+            <listEntry value="7">@Strings.Distance</listEntry>
+            <listEntry value="8">@Strings.Floors</listEntry>
+            <listEntry value="9">@Strings.BatteryDays</listEntry>
+            <listEntry value="10">@Strings.Weather</listEntry>
+            <listEntry value="11">@Strings.SunTimes</listEntry>
+            <listEntry value="12">@Strings.Vo2Running</listEntry>
+            <listEntry value="13">@Strings.Vo2Cycling</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.row3" title="@Strings.Row3Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Off</listEntry>
+            <listEntry value="1">@Strings.HeartRate</listEntry>
+            <listEntry value="2">@Strings.BodyBattery</listEntry>
+            <listEntry value="3">@Strings.Steps</listEntry>
+            <listEntry value="4">@Strings.BatteryPercent</listEntry>
+            <listEntry value="5">@Strings.Stress</listEntry>
+            <listEntry value="6">@Strings.Calories</listEntry>
+            <listEntry value="7">@Strings.Distance</listEntry>
+            <listEntry value="8">@Strings.Floors</listEntry>
+            <listEntry value="9">@Strings.BatteryDays</listEntry>
+            <listEntry value="10">@Strings.Weather</listEntry>
+            <listEntry value="11">@Strings.SunTimes</listEntry>
+            <listEntry value="12">@Strings.Vo2Running</listEntry>
+            <listEntry value="13">@Strings.Vo2Cycling</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.row4" title="@Strings.Row4Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Off</listEntry>
+            <listEntry value="1">@Strings.HeartRate</listEntry>
+            <listEntry value="2">@Strings.BodyBattery</listEntry>
+            <listEntry value="3">@Strings.Steps</listEntry>
+            <listEntry value="4">@Strings.BatteryPercent</listEntry>
+            <listEntry value="5">@Strings.Stress</listEntry>
+            <listEntry value="6">@Strings.Calories</listEntry>
+            <listEntry value="7">@Strings.Distance</listEntry>
+            <listEntry value="8">@Strings.Floors</listEntry>
+            <listEntry value="9">@Strings.BatteryDays</listEntry>
+            <listEntry value="10">@Strings.Weather</listEntry>
+            <listEntry value="11">@Strings.SunTimes</listEntry>
+            <listEntry value="12">@Strings.Vo2Running</listEntry>
+            <listEntry value="13">@Strings.Vo2Cycling</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.row5" title="@Strings.Row5Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Off</listEntry>
+            <listEntry value="1">@Strings.HeartRate</listEntry>
+            <listEntry value="2">@Strings.BodyBattery</listEntry>
+            <listEntry value="3">@Strings.Steps</listEntry>
+            <listEntry value="4">@Strings.BatteryPercent</listEntry>
+            <listEntry value="5">@Strings.Stress</listEntry>
+            <listEntry value="6">@Strings.Calories</listEntry>
+            <listEntry value="7">@Strings.Distance</listEntry>
+            <listEntry value="8">@Strings.Floors</listEntry>
+            <listEntry value="9">@Strings.BatteryDays</listEntry>
+            <listEntry value="10">@Strings.Weather</listEntry>
+            <listEntry value="11">@Strings.SunTimes</listEntry>
+            <listEntry value="12">@Strings.Vo2Running</listEntry>
+            <listEntry value="13">@Strings.Vo2Cycling</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.row6" title="@Strings.Row6Title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.Off</listEntry>
+            <listEntry value="1">@Strings.HeartRate</listEntry>
+            <listEntry value="2">@Strings.BodyBattery</listEntry>
+            <listEntry value="3">@Strings.Steps</listEntry>
+            <listEntry value="4">@Strings.BatteryPercent</listEntry>
+            <listEntry value="5">@Strings.Stress</listEntry>
+            <listEntry value="6">@Strings.Calories</listEntry>
+            <listEntry value="7">@Strings.Distance</listEntry>
+            <listEntry value="8">@Strings.Floors</listEntry>
+            <listEntry value="9">@Strings.BatteryDays</listEntry>
+            <listEntry value="10">@Strings.Weather</listEntry>
+            <listEntry value="11">@Strings.SunTimes</listEntry>
+            <listEntry value="12">@Strings.Vo2Running</listEntry>
+            <listEntry value="13">@Strings.Vo2Cycling</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

@@ -1,0 +1,30 @@
+<strings>
+    <string id="AppName">Garmin Terminal</string>
+    <string id="ThemeTitle">Color theme</string>
+    <string id="ThemeDark">Dark</string>
+    <string id="ThemeSolarizedLight">Solarized light</string>
+    <string id="HeaderNameTitle">Header name</string>
+    <string id="FontStyleTitle">Font</string>
+    <string id="FontGarmin">Garmin</string>
+    <string id="FontMonospace">Monospace</string>
+    <string id="Row1Title">Row 1</string>
+    <string id="Row2Title">Row 2</string>
+    <string id="Row3Title">Row 3</string>
+    <string id="Row4Title">Row 4</string>
+    <string id="Row5Title">Row 5</string>
+    <string id="Row6Title">Row 6</string>
+    <string id="Off">Off</string>
+    <string id="HeartRate">Heart rate</string>
+    <string id="Steps">Steps</string>
+    <string id="BatteryPercent">Battery %</string>
+    <string id="Stress">Stress</string>
+    <string id="Calories">Calories</string>
+    <string id="Distance">Distance</string>
+    <string id="Floors">Floors</string>
+    <string id="BatteryDays">Battery days</string>
+    <string id="BodyBattery">Body Battery</string>
+    <string id="Weather">Weather</string>
+    <string id="SunTimes">Sunrise / sunset</string>
+    <string id="Vo2Running">VO2max run</string>
+    <string id="Vo2Cycling">VO2max bike</string>
+</strings>

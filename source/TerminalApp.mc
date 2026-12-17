@@ -9,4 +9,8 @@ class TerminalApp extends Application.AppBase {
     function getInitialView() {
         return [ new TerminalView() ];
     }
+
+    function onSettingsChanged() as Void {
+        WatchUi.requestUpdate();
+    }
 }

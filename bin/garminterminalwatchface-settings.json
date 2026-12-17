@@ -1,0 +1,435 @@
+{
+  "settings" : [ {
+    "key" : "theme",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "ThemeTitle",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "ThemeDark",
+      "value" : 0
+    }, {
+      "display" : "ThemeSolarizedLight",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "headerName",
+    "valueType" : "string",
+    "defaultValue" : "fenix",
+    "configTitle" : "HeaderNameTitle",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : 16
+  }, {
+    "key" : "fontStyle",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "FontStyleTitle",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "FontGarmin",
+      "value" : 0
+    }, {
+      "display" : "FontMonospace",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "row1",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Row1Title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Off",
+      "value" : 0
+    }, {
+      "display" : "HeartRate",
+      "value" : 1
+    }, {
+      "display" : "BodyBattery",
+      "value" : 2
+    }, {
+      "display" : "Steps",
+      "value" : 3
+    }, {
+      "display" : "BatteryPercent",
+      "value" : 4
+    }, {
+      "display" : "Stress",
+      "value" : 5
+    }, {
+      "display" : "Calories",
+      "value" : 6
+    }, {
+      "display" : "Distance",
+      "value" : 7
+    }, {
+      "display" : "Floors",
+      "value" : 8
+    }, {
+      "display" : "BatteryDays",
+      "value" : 9
+    }, {
+      "display" : "Weather",
+      "value" : 10
+    }, {
+      "display" : "SunTimes",
+      "value" : 11
+    }, {
+      "display" : "Vo2Running",
+      "value" : 12
+    }, {
+      "display" : "Vo2Cycling",
+      "value" : 13
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "row2",
+    "valueType" : "number",
+    "defaultValue" : 2,
+    "configTitle" : "Row2Title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Off",
+      "value" : 0
+    }, {
+      "display" : "HeartRate",
+      "value" : 1
+    }, {
+      "display" : "BodyBattery",
+      "value" : 2
+    }, {
+      "display" : "Steps",
+      "value" : 3
+    }, {
+      "display" : "BatteryPercent",
+      "value" : 4
+    }, {
+      "display" : "Stress",
+      "value" : 5
+    }, {
+      "display" : "Calories",
+      "value" : 6
+    }, {
+      "display" : "Distance",
+      "value" : 7
+    }, {
+      "display" : "Floors",
+      "value" : 8
+    }, {
+      "display" : "BatteryDays",
+      "value" : 9
+    }, {
+      "display" : "Weather",
+      "value" : 10
+    }, {
+      "display" : "SunTimes",
+      "value" : 11
+    }, {
+      "display" : "Vo2Running",
+      "value" : 12
+    }, {
+      "display" : "Vo2Cycling",
+      "value" : 13
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "row3",
+    "valueType" : "number",
+    "defaultValue" : 3,
+    "configTitle" : "Row3Title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Off",
+      "value" : 0
+    }, {
+      "display" : "HeartRate",
+      "value" : 1
+    }, {
+      "display" : "BodyBattery",
+      "value" : 2
+    }, {
+      "display" : "Steps",
+      "value" : 3
+    }, {
+      "display" : "BatteryPercent",
+      "value" : 4
+    }, {
+      "display" : "Stress",
+      "value" : 5
+    }, {
+      "display" : "Calories",
+      "value" : 6
+    }, {
+      "display" : "Distance",
+      "value" : 7
+    }, {
+      "display" : "Floors",
+      "value" : 8
+    }, {
+      "display" : "BatteryDays",
+      "value" : 9
+    }, {
+      "display" : "Weather",
+      "value" : 10
+    }, {
+      "display" : "SunTimes",
+      "value" : 11
+    }, {
+      "display" : "Vo2Running",
+      "value" : 12
+    }, {
+      "display" : "Vo2Cycling",
+      "value" : 13
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "row4",
+    "valueType" : "number",
+    "defaultValue" : 13,
+    "configTitle" : "Row4Title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Off",
+      "value" : 0
+    }, {
+      "display" : "HeartRate",
+      "value" : 1
+    }, {
+      "display" : "BodyBattery",
+      "value" : 2
+    }, {
+      "display" : "Steps",
+      "value" : 3
+    }, {
+      "display" : "BatteryPercent",
+      "value" : 4
+    }, {
+      "display" : "Stress",
+      "value" : 5
+    }, {
+      "display" : "Calories",
+      "value" : 6
+    }, {
+      "display" : "Distance",
+      "value" : 7
+    }, {
+      "display" : "Floors",
+      "value" : 8
+    }, {
+      "display" : "BatteryDays",
+      "value" : 9
+    }, {
+      "display" : "Weather",
+      "value" : 10
+    }, {
+      "display" : "SunTimes",
+      "value" : 11
+    }, {
+      "display" : "Vo2Running",
+      "value" : 12
+    }, {
+      "display" : "Vo2Cycling",
+      "value" : 13
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "row5",
+    "valueType" : "number",
+    "defaultValue" : 10,
+    "configTitle" : "Row5Title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Off",
+      "value" : 0
+    }, {
+      "display" : "HeartRate",
+      "value" : 1
+    }, {
+      "display" : "BodyBattery",
+      "value" : 2
+    }, {
+      "display" : "Steps",
+      "value" : 3
+    }, {
+      "display" : "BatteryPercent",
+      "value" : 4
+    }, {
+      "display" : "Stress",
+      "value" : 5
+    }, {
+      "display" : "Calories",
+      "value" : 6
+    }, {
+      "display" : "Distance",
+      "value" : 7
+    }, {
+      "display" : "Floors",
+      "value" : 8
+    }, {
+      "display" : "BatteryDays",
+      "value" : 9
+    }, {
+      "display" : "Weather",
+      "value" : 10
+    }, {
+      "display" : "SunTimes",
+      "value" : 11
+    }, {
+      "display" : "Vo2Running",
+      "value" : 12
+    }, {
+      "display" : "Vo2Cycling",
+      "value" : 13
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "row6",
+    "valueType" : "number",
+    "defaultValue" : 11,
+    "configTitle" : "Row6Title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Off",
+      "value" : 0
+    }, {
+      "display" : "HeartRate",
+      "value" : 1
+    }, {
+      "display" : "BodyBattery",
+      "value" : 2
+    }, {
+      "display" : "Steps",
+      "value" : 3
+    }, {
+      "display" : "BatteryPercent",
+      "value" : 4
+    }, {
+      "display" : "Stress",
+      "value" : 5
+    }, {
+      "display" : "Calories",
+      "value" : 6
+    }, {
+      "display" : "Distance",
+      "value" : 7
+    }, {
+      "display" : "Floors",
+      "value" : 8
+    }, {
+      "display" : "BatteryDays",
+      "value" : 9
+    }, {
+      "display" : "Weather",
+      "value" : 10
+    }, {
+      "display" : "SunTimes",
+      "value" : 11
+    }, {
+      "display" : "Vo2Running",
+      "value" : 12
+    }, {
+      "display" : "Vo2Cycling",
+      "value" : 13
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "FontStyleTitle" : "Font",
+      "FontGarmin" : "Garmin",
+      "Steps" : "Steps",
+      "ThemeTitle" : "Color theme",
+      "HeartRate" : "Heart rate",
+      "Row5Title" : "Row 5",
+      "ThemeDark" : "Dark",
+      "BatteryPercent" : "Battery %",
+      "Off" : "Off",
+      "AppName" : "Garmin Terminal",
+      "ThemeSolarizedLight" : "Solarized light",
+      "BodyBattery" : "Body Battery",
+      "Row4Title" : "Row 4",
+      "Distance" : "Distance",
+      "Floors" : "Floors",
+      "Vo2Cycling" : "VO2max bike",
+      "BatteryDays" : "Battery days",
+      "Row1Title" : "Row 1",
+      "FontMonospace" : "Monospace",
+      "HeaderNameTitle" : "Header name",
+      "Stress" : "Stress",
+      "Calories" : "Calories",
+      "Weather" : "Weather",
+      "Row3Title" : "Row 3",
+      "Row6Title" : "Row 6",
+      "Row2Title" : "Row 2",
+      "SunTimes" : "Sunrise / sunset",
+      "Vo2Running" : "VO2max run"
+    }
+  }
+}
